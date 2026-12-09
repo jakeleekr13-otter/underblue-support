@@ -337,7 +337,7 @@ def page(loc, md, captions, guides):
     if key in guides:
         gui = guides[key]["ui"]
         guides_html = f"""  <section>
-    <h2>{e(gui["guides_h"])}</h2>
+    <h2><a href="{up}{rel}guides/">{e(gui["guides_h"])}</a></h2>
     <ul class="guides">
 {guide_list(key, guides, up)}
     </ul>
@@ -530,6 +530,7 @@ def guide_page(loc, slug, guides):
   <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
   <link rel="stylesheet" href="{up}landing.css">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(crumbs(rel, ui["guides_h"], g["h1"], url), ensure_ascii=False)}</script>
 </head>
 <body>
   <header class="top">
@@ -544,7 +545,7 @@ def guide_page(loc, slug, guides):
   <main class="article">
   <article>
   <header class="article-head">
-    <p class="muted small"><a href="{up}{rel}">UnderBlue</a> › {e(ui["guides_h"])}</p>
+    <p class="muted small"><a href="{up}{rel}">UnderBlue</a> › <a href="{up}{rel}guides/">{e(ui["guides_h"])}</a></p>
     <h1>{e(g["h1"])}</h1>
     <img class="art" src="{up}assets/guides/{slug}.svg" width="640" height="320" alt="{e(g["h1"])}">
 {intro}
@@ -578,6 +579,109 @@ def guide_page(loc, slug, guides):
 """
 
 
+def crumbs(rel, hub_name, page_name=None, page_url=None):
+    """BreadcrumbList JSON-LD: UnderBlue > guides hub [> guide]."""
+    items = [("UnderBlue", f"{SITE}/{rel}"), (hub_name, f"{SITE}/{rel}guides/")]
+    if page_name:
+        items.append((page_name, page_url))
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(items, 1)
+    ]}
+
+
+def hub_page(loc, guides):
+    """The guides hub of one language: <locale dir>/guides/index.html."""
+    key, rel, lang, _, _, og_locale = loc
+    e = html.escape
+    ui = guides[key]["ui"]
+    path = f"{rel}guides/"
+    url = f"{SITE}/{path}"
+    up = "../" * path.count("/")
+    title = f'{ui["guides_h"]} | UnderBlue'
+    desc = ui["hub_desc"]
+    have = [l for l in LOCALES if l[0] in guides]
+    alternates = "\n".join(
+        f'  <link rel="alternate" hreflang="{l[2]}" href="{SITE}/{l[1]}guides/">' for l in have
+    ) + f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}/guides/">'
+    langs = "\n".join(
+        f'      <li><a href="{up}{l[1]}guides/" hreflang="{l[2]}" lang="{l[2]}"'
+        + (' aria-current="page"' if l[0] == key else "") + f">{NATIVE[l[0]]}</a></li>"
+        for l in have
+    )
+    g = guides[key]["guides"]
+    ld = {
+        "@context": "https://schema.org", "@type": "CollectionPage",
+        "name": ui["guides_h"], "description": desc, "url": url, "inLanguage": lang,
+        "mainEntity": {"@type": "ItemList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "url": f"{SITE}/{rel}guides/{s}/", "name": g[s]["h1"]}
+            for i, s in enumerate([s for s in GUIDE_ORDER if s in g], 1)
+        ]},
+    }
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{e(title)}</title>
+  <meta name="description" content="{e(desc)}">
+  <link rel="canonical" href="{url}">
+{alternates}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UnderBlue">
+  <meta property="og:title" content="{e(title)}">
+  <meta property="og:description" content="{e(desc)}">
+  <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{SITE}/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="628">
+  <meta property="og:locale" content="{og_locale}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6815881625">
+  <link rel="icon" type="image/png" href="{up}assets/favicon.png">
+  <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="{up}landing.css">
+  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(crumbs(rel, ui["guides_h"]), ensure_ascii=False)}</script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{up}{rel}"><img src="{up}assets/apple-touch-icon.png" width="36" height="36" alt="">UnderBlue</a>
+    <nav aria-label="{e(UI[key]["lang"])}">
+      <ul class="langs">
+{langs}
+      </ul>
+    </nav>
+  </header>
+
+  <main class="article">
+  <header class="article-head">
+    <p class="muted small"><a href="{up}{rel}">UnderBlue</a> › {e(ui["guides_h"])}</p>
+    <h1>{e(ui["guides_h"])}</h1>
+    <p class="lead">{e(desc)}</p>
+  </header>
+
+  <section>
+    <ul class="guides">
+{guide_list(key, guides, up)}
+    </ul>
+  </section>
+
+  <section class="card cta">
+    <h2>{e(ui["cta_h"])}</h2>
+    <p>{e(ui["cta_p"])}</p>
+    <a class="badge" href="{APP_STORE}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
+  </section>
+  </main>
+
+  <footer>
+    <p><a href="{up}{rel}">UnderBlue</a> · <a href="{up}support/">{e(UI[key]["support"])}</a> · <a href="{up}privacy/">{e(UI[key]["privacy"])}</a></p>
+    <p class="muted small">© 2026 Enheart</p>
+  </footer>
+</body>
+</html>
+"""
+
+
 def sitemap(guides):
     urls = [f"{SITE}/{l[1]}" for l in LOCALES] + [f"{SITE}/support/", f"{SITE}/privacy/"]
     alt = "".join(
@@ -587,6 +691,12 @@ def sitemap(guides):
     for u in urls:
         extra = alt if u in urls[:len(LOCALES)] else ""
         rows.append(f"  <url>\n    <loc>{u}</loc>{extra}\n  </url>")
+    hubs = [l for l in LOCALES if l[0] in guides]
+    halt = "".join(
+        f'\n    <xhtml:link rel="alternate" hreflang="{l[2]}" href="{SITE}/{l[1]}guides/"/>' for l in hubs
+    )
+    for l in hubs:
+        rows.append(f"  <url>\n    <loc>{SITE}/{l[1]}guides/</loc>{halt}\n  </url>")
     for slug in GUIDE_ORDER:
         have = [l for l in LOCALES if l[0] in guides and slug in guides[l[0]]["guides"]]
         galt = "".join(
@@ -610,6 +720,11 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(loc, md, captions, guides))
         print("wrote", out.relative_to(ROOT))
+        if loc[0] in guides:
+            out = ROOT / loc[1] / "guides" / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(hub_page(loc, guides))
+            print("wrote", out.relative_to(ROOT))
         for slug in GUIDE_ORDER:
             if loc[0] in guides and slug in guides[loc[0]]["guides"]:
                 out = ROOT / loc[1] / "guides" / slug / "index.html"

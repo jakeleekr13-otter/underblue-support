@@ -61,6 +61,60 @@
     <loc>https://underblue.enheart.me/privacy/</loc>
   </url>
   <url>
+    <loc>https://underblue.enheart.me/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://underblue.enheart.me/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://underblue.enheart.me/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://underblue.enheart.me/es/guides/"/>
+  </url>
+  <url>
+    <loc>https://underblue.enheart.me/ko/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://underblue.enheart.me/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://underblue.enheart.me/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://underblue.enheart.me/es/guides/"/>
+  </url>
+  <url>
+    <loc>https://underblue.enheart.me/ja/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://underblue.enheart.me/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://underblue.enheart.me/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://underblue.enheart.me/es/guides/"/>
+  </url>
+  <url>
+    <loc>https://underblue.enheart.me/zh-hans/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://underblue.enheart.me/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://underblue.enheart.me/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://underblue.enheart.me/es/guides/"/>
+  </url>
+  <url>
+    <loc>https://underblue.enheart.me/zh-hant/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://underblue.enheart.me/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://underblue.enheart.me/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://underblue.enheart.me/es/guides/"/>
+  </url>
+  <url>
+    <loc>https://underblue.enheart.me/es/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://underblue.enheart.me/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://underblue.enheart.me/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://underblue.enheart.me/es/guides/"/>
+  </url>
+  <url>
     <loc>https://underblue.enheart.me/guides/underwater-photo-tips/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>

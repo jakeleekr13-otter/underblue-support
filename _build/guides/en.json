@@ -1,6 +1,7 @@
 {
   "published": "2026-11-02",
   "ui": {
+    "hub_desc": "Guides for better underwater photos and videos: shooting tips, phone housings, action cameras, fixing blue or green photos, and color correction apps compared.",
     "guides_h": "Underwater photo and video guides",
     "more": "More guides",
     "cta_h": "Fix the color with UnderBlue",
@@ -10,11 +11,12 @@
   },
   "guides": {
     "underwater-photo-tips": {
+      "modified": "2026-12-09",
       "title": "Underwater Photo Tips: Clearer, More Colorful Shots | UnderBlue",
       "description": "Simple tips for better underwater photos with a phone or camera. Get close, use good light, avoid backscatter, and fix the color after the dive.",
       "h1": "Underwater photo tips: clearer, more colorful shots",
       "intro": [
-        "Water changes light. Red fades first, then orange and yellow. Distant things look soft and hazy.",
+        "Underwater photos often look blue or green, because water changes light. Red fades first, then orange and yellow. Distant things look soft and hazy.",
         "These tips help you keep more color and detail. They work with a phone or a camera."
       ],
       "sections": [
@@ -75,11 +77,12 @@
       "cta": "UnderBlue corrects the color of the whole clip and keeps it steady from frame to frame. It keeps the original frame rate, timing and sound. It can also export HDR video when the source and your iPhone support it."
     },
     "smartphone-underwater-housing": {
+      "modified": "2026-12-09",
       "title": "How to Use a Smartphone Underwater Housing | UnderBlue",
       "description": "How to use a phone housing for snorkeling and diving. Why a water-resistant phone is not enough, how to check for leaks, and how to get better photos and videos.",
       "h1": "How to use a smartphone underwater housing",
       "intro": [
-        "A housing lets you take your phone snorkeling and diving. It keeps the phone dry and lets you use its camera under water.",
+        "A smartphone underwater housing lets you take your phone snorkeling and diving. It keeps the phone dry and lets you use its camera under water.",
         "Here is how to choose one, check it and use it safely."
       ],
       "sections": [
@@ -111,11 +114,12 @@
       "cta": "Photos and videos from a housing still look blue or green. Open them in UnderBlue from your photo library, or share them to UnderBlue from the Photos app."
     },
     "action-camera-underwater": {
+      "modified": "2026-12-09",
       "title": "Action Camera Underwater: What to Check Before You Dive | UnderBlue",
       "description": "Before you take an action camera under water, check the depth rating, seals, fog, battery and color filters. Then fix the color of your footage on iPhone.",
       "h1": "Action camera under water: what to check before you dive",
       "intro": [
-        "Action cameras are small, tough and easy to take diving. But one small mistake can flood the camera or spoil the footage.",
+        "Action cameras are small, tough and easy to take underwater. But one small mistake can flood the camera or spoil the footage.",
         "Check these points before you get in the water."
       ],
       "sections": [

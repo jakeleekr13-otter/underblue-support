@@ -1,6 +1,7 @@
 {
   "published": "2026-11-02",
   "ui": {
+    "hub_desc": "Guías para mejorar tus fotos y vídeos submarinos: consejos de grabación, carcasas para móvil, cámaras de acción, cómo corregir fotos azules o verdes y una comparativa de apps de color.",
     "guides_h": "Guías de fotografía y vídeo submarinos",
     "more": "Más guías",
     "cta_h": "Corrige el color con UnderBlue",
@@ -10,11 +11,12 @@
   },
   "guides": {
     "underwater-photo-tips": {
+      "modified": "2026-12-09",
       "title": "Consejos de fotografía submarina: fotos más nítidas y con más color | UnderBlue",
       "description": "Consejos sencillos para hacer mejores fotos submarinas con el móvil o una cámara. Acércate, aprovecha la luz, evita las partículas en suspensión y corrige el color después de la inmersión.",
       "h1": "Consejos de fotografía submarina: fotos más nítidas y con más color",
       "intro": [
-        "El agua cambia la luz. El rojo desaparece primero, luego el naranja y el amarillo. Lo que está lejos se ve borroso y con neblina.",
+        "En la fotografía submarina, las fotos suelen salir azules o verdes, porque el agua cambia la luz. El rojo desaparece primero, luego el naranja y el amarillo. Lo que está lejos se ve borroso y con neblina.",
         "Estos consejos te ayudan a conservar más color y más detalle. Sirven tanto para el móvil como para una cámara."
       ],
       "sections": [
@@ -75,11 +77,12 @@
       "cta": "UnderBlue corrige el color de todo el clip y lo mantiene estable de un fotograma a otro. Conserva la frecuencia de fotogramas, la sincronización y el audio originales. También puede exportar vídeo HDR si el vídeo original y tu iPhone lo admiten."
     },
     "smartphone-underwater-housing": {
+      "modified": "2026-12-09",
       "title": "Cómo usar una carcasa submarina para móvil | UnderBlue",
       "description": "Cómo usar una carcasa submarina para móvil en snorkel y buceo. Por qué no basta con un móvil resistente al agua, cómo comprobar que no hay fugas y cómo conseguir mejores fotos y vídeos.",
       "h1": "Cómo usar una carcasa submarina para móvil",
       "intro": [
-        "Una carcasa te permite llevarte el móvil a hacer snorkel o a bucear. Lo mantiene seco y te deja usar su cámara bajo el agua.",
+        "Una carcasa submarina para móvil te permite llevarte el móvil a hacer snorkel o a bucear. Lo mantiene seco y te deja usar su cámara bajo el agua.",
         "Aquí tienes cómo elegir una, revisarla y usarla con seguridad."
       ],
       "sections": [
@@ -111,11 +114,12 @@
       "cta": "Las fotos y los vídeos hechos con una carcasa siguen saliendo azules o verdes. Ábrelos en UnderBlue desde tu fototeca, o compártelos con UnderBlue desde la app Fotos."
     },
     "action-camera-underwater": {
+      "modified": "2026-12-09",
       "title": "Cámara de acción bajo el agua: qué revisar antes de bucear | UnderBlue",
       "description": "Antes de llevar una cámara de acción bajo el agua, revisa la profundidad máxima, las juntas, el vaho, la batería y los filtros de color. Después, corrige el color de tus imágenes en el iPhone.",
       "h1": "Cámara de acción bajo el agua: qué revisar antes de bucear",
       "intro": [
-        "Las cámaras de acción son pequeñas, resistentes y fáciles de llevar al bucear. Pero un pequeño error puede inundar la cámara o arruinar las imágenes.",
+        "Las cámaras de acción son pequeñas, resistentes y fáciles de llevar bajo el agua. Pero un pequeño error puede inundar la cámara o arruinar las imágenes.",
         "Revisa estos puntos antes de meterte en el agua."
       ],
       "sections": [
