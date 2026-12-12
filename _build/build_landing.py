@@ -53,8 +53,12 @@ NATIVE = {"en": "English", "ko": "한국어", "ja": "日本語", "zh-hans": "简
 EN_CAPTIONS = ["Bring back the real colour.", "Reef colour, restored.", "Video, fixed too.",
                "Pick a look. Set the strength.", "Stays on your iPhone."]
 
+# "h1" and "desc" are site-only, keyword-first copy for the landing H1 and the meta
+# description (Jake, 12 Dec 2026). The store subtitle and promo text stay as they are:
+# the promo text is still the lead paragraph.
 UI = {
     "en": {
+        "h1": 'Underwater photo and video color correction', "desc": 'Fix blue and green underwater photos and videos on iPhone and Mac. UnderBlue brings back natural color on your device, with no account. Try it free.',
         "title": "UnderBlue — Underwater Photo & Video Color Correction for iPhone & Mac",
         "mac_name": "UnderBlue for Mac", "soon": "coming soon",
         "mac_p": "Fix a whole dive in one batch. Photos and videos together, on your Mac.",
@@ -65,6 +69,7 @@ UI = {
         "sister_h": "Also by Enheart", "sister_p": "a dive logbook for scuba divers and freedivers.",
     },
     "ko": {
+        "h1": '수중 사진·영상 색보정 앱', "desc": '파랗거나 초록빛으로 나온 수중 사진과 다이빙 영상의 색을 iPhone과 Mac에서 보정하세요. 기기 안에서 처리하고 계정이 필요 없습니다. 무료로 써 볼 수 있습니다.',
         "title": "UnderBlue — 수중 사진·영상 색보정 앱 (iPhone·Mac)",
         "mac_name": "Mac 버전", "soon": "출시 예정",
         "mac_p": "다이빙 한 번의 사진과 영상을 Mac에서 한꺼번에 보정하세요.",
@@ -75,6 +80,7 @@ UI = {
         "sister_h": "Enheart의 다른 앱", "sister_p": "스쿠버 다이버와 프리다이버를 위한 다이브 로그북입니다.",
     },
     "ja": {
+        "h1": '水中写真・水中動画の色補正アプリ', "desc": '青や緑になった水中写真とダイビング動画の色を、iPhoneとMacで補正。処理はデバイス上で完結し、アカウントは不要です。無料で試せます。',
         "title": "UnderBlue — 水中写真・水中動画の色補正アプリ（iPhone・Mac）",
         "mac_name": "Mac版", "soon": "近日公開",
         "mac_p": "1回のダイビングの写真とビデオを、Macでまとめて補正できます。",
@@ -85,6 +91,7 @@ UI = {
         "sister_h": "Enheartのほかのアプリ", "sister_p": "スクーバダイバーとフリーダイバーのためのダイブログブックです。",
     },
     "zh-hans": {
+        "h1": '水下照片与视频色彩校正 App', "desc": '在 iPhone 和 Mac 上修正偏蓝、偏绿的水下照片和潜水视频。在设备上处理，无需账户，可免费试用。',
         "title": "UnderBlue — 水下照片与视频色彩校正 App（iPhone 与 Mac）",
         "mac_name": "Mac 版", "soon": "即将推出",
         "mac_p": "在 Mac 上一次批量校正整次潜水的照片和视频。",
@@ -95,6 +102,7 @@ UI = {
         "sister_h": "Enheart 的其他应用", "sister_p": "为水肺潜水员和自由潜水员打造的潜水日志。",
     },
     "zh-hant": {
+        "h1": '水下照片與影片色彩校正 App', "desc": '在 iPhone 和 Mac 上修正偏藍、偏綠的水下照片與潛水影片。在裝置上處理，不需帳號，可免費試用。',
         "title": "UnderBlue — 水下照片與影片色彩校正 App（iPhone 與 Mac）",
         "mac_name": "Mac 版", "soon": "即將推出",
         "mac_p": "在 Mac 上一次批次校正整趟潛水的照片與影片。",
@@ -105,6 +113,7 @@ UI = {
         "sister_h": "Enheart 的其他 App", "sister_p": "為水肺潛水員與自由潛水員打造的潛水日誌。",
     },
     "es": {
+        "h1": 'Corrige el color de tus fotos y vídeos submarinos', "desc": 'Arregla fotos y vídeos submarinos azules o verdes en iPhone y Mac. UnderBlue devuelve el color natural en tu dispositivo, sin cuenta. Pruébala gratis.',
         "title": "UnderBlue — Corrige el color de tus fotos y vídeos submarinos (iPhone y Mac)",
         "mac_name": "UnderBlue para Mac", "soon": "muy pronto",
         "mac_p": "Corrige toda una inmersión en un solo lote. Fotos y vídeos juntos, en tu Mac.",
@@ -293,6 +302,8 @@ def page(loc, md, captions, guides):
     e = html.escape
     subtitle = field(md, f"{meta_name} subtitle")
     promo = field(md, f"{meta_name} promotional text")
+    h1 = ui.get("h1", subtitle)
+    desc = ui.get("desc", promo)
     intro, feat_h, bullets, pricing, note = parse_description(section(md, f"{meta_name} description"))
     keywords = field(section(md, "Keywords"), meta_name).split(" (")[0]
     if cap_key:
@@ -313,7 +324,7 @@ def page(loc, md, captions, guides):
     ld = {
         "@context": "https://schema.org", "@type": "SoftwareApplication",
         "name": "UnderBlue", "operatingSystem": "iOS, macOS", "applicationCategory": "MultimediaApplication",
-        "description": promo, "url": url, "image": f"{SITE}/assets/og.jpg", "inLanguage": lang,
+        "description": desc, "url": url, "image": f"{SITE}/assets/og.jpg", "inLanguage": lang,
         "installUrl": APP_STORE, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
     }
     shots = "\n".join(
@@ -350,14 +361,14 @@ def page(loc, md, captions, guides):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(ui["title"])}</title>
-  <meta name="description" content="{e(promo)}">
+  <meta name="description" content="{e(desc)}">
   <meta name="keywords" content="{e(keywords)}">
   <link rel="canonical" href="{url}">
 {alternates}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="UnderBlue">
   <meta property="og:title" content="{e(ui["title"])}">
-  <meta property="og:description" content="{e(promo)}">
+  <meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{SITE}/assets/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -382,7 +393,7 @@ def page(loc, md, captions, guides):
 
   <main>
   <section class="hero">
-    <h1>{e(subtitle)}</h1>
+    <h1>{e(h1)}</h1>
     <p class="lead">{e(promo)}</p>
     <p class="mac-link"><a href="#mac">{e(ui["mac_link"])}</a></p>
     <img class="hero-img" src="{up}assets/hero.jpg" width="1600" height="960" alt="{e(alts[0])}">
