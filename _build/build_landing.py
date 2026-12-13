@@ -58,6 +58,7 @@ EN_CAPTIONS = ["Bring back the real colour.", "Reef colour, restored.", "Video, 
 # the promo text is still the lead paragraph.
 UI = {
     "en": {
+        "badge_note": "Free to try · No account · Processed on your device",
         "h1": 'Underwater photo and video color correction', "desc": 'Fix blue and green underwater photos and videos on iPhone and Mac. UnderBlue brings back natural color on your device, with no account. Try it free.',
         "title": "UnderBlue — Underwater Photo & Video Color Correction for iPhone & Mac",
         "mac_name": "UnderBlue for Mac", "soon": "coming soon",
@@ -69,6 +70,7 @@ UI = {
         "sister_h": "Also by Enheart", "sister_p": "a dive logbook for scuba divers and freedivers.",
     },
     "ko": {
+        "badge_note": "무료 체험 · 계정 불필요 · 기기 안에서 처리",
         "h1": '수중 사진·영상 색보정 앱', "desc": '파랗거나 초록빛으로 나온 수중 사진과 다이빙 영상의 색을 iPhone과 Mac에서 보정하세요. 기기 안에서 처리하고 계정이 필요 없습니다. 무료로 써 볼 수 있습니다.',
         "title": "UnderBlue — 수중 사진·영상 색보정 앱 (iPhone·Mac)",
         "mac_name": "Mac 버전", "soon": "출시 예정",
@@ -80,6 +82,7 @@ UI = {
         "sister_h": "Enheart의 다른 앱", "sister_p": "스쿠버 다이버와 프리다이버를 위한 다이브 로그북입니다.",
     },
     "ja": {
+        "badge_note": "無料でお試し · アカウント不要 · 端末内で処理",
         "h1": '水中写真・水中動画の色補正アプリ', "desc": '青や緑になった水中写真とダイビング動画の色を、iPhoneとMacで補正。処理はデバイス上で完結し、アカウントは不要です。無料で試せます。',
         "title": "UnderBlue — 水中写真・水中動画の色補正アプリ（iPhone・Mac）",
         "mac_name": "Mac版", "soon": "近日公開",
@@ -91,6 +94,7 @@ UI = {
         "sister_h": "Enheartのほかのアプリ", "sister_p": "スクーバダイバーとフリーダイバーのためのダイブログブックです。",
     },
     "zh-hans": {
+        "badge_note": "免费试用 · 无需账号 · 在设备上处理",
         "h1": '水下照片与视频色彩校正 App', "desc": '在 iPhone 和 Mac 上修正偏蓝、偏绿的水下照片和潜水视频。在设备上处理，无需账户，可免费试用。',
         "title": "UnderBlue — 水下照片与视频色彩校正 App（iPhone 与 Mac）",
         "mac_name": "Mac 版", "soon": "即将推出",
@@ -102,6 +106,7 @@ UI = {
         "sister_h": "Enheart 的其他应用", "sister_p": "为水肺潜水员和自由潜水员打造的潜水日志。",
     },
     "zh-hant": {
+        "badge_note": "免費試用 · 不需帳號 · 在裝置上處理",
         "h1": '水下照片與影片色彩校正 App', "desc": '在 iPhone 和 Mac 上修正偏藍、偏綠的水下照片與潛水影片。在裝置上處理，不需帳號，可免費試用。',
         "title": "UnderBlue — 水下照片與影片色彩校正 App（iPhone 與 Mac）",
         "mac_name": "Mac 版", "soon": "即將推出",
@@ -113,6 +118,7 @@ UI = {
         "sister_h": "Enheart 的其他 App", "sister_p": "為水肺潛水員與自由潛水員打造的潛水日誌。",
     },
     "es": {
+        "badge_note": "Prueba gratis · Sin cuenta · Procesado en tu dispositivo",
         "h1": 'Corrige el color de tus fotos y vídeos submarinos', "desc": 'Arregla fotos y vídeos submarinos azules o verdes en iPhone y Mac. UnderBlue devuelve el color natural en tu dispositivo, sin cuenta. Pruébala gratis.',
         "title": "UnderBlue — Corrige el color de tus fotos y vídeos submarinos (iPhone y Mac)",
         "mac_name": "UnderBlue para Mac", "soon": "muy pronto",
@@ -395,6 +401,8 @@ def page(loc, md, captions, guides):
   <section class="hero">
     <h1>{e(h1)}</h1>
     <p class="lead">{e(promo)}</p>
+    <a class="badge" href="{APP_STORE}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
+    <p class="muted small badge-note">{e(ui["badge_note"])}</p>
     <p class="mac-link"><a href="#mac">{e(ui["mac_link"])}</a></p>
     <img class="hero-img" src="{up}assets/hero.jpg" width="1600" height="960" alt="{e(alts[0])}">
   </section>
@@ -561,6 +569,12 @@ def guide_page(loc, slug, guides):
     <img class="art" src="{up}assets/guides/{slug}.svg" width="640" height="320" alt="{e(g["h1"])}">
 {intro}
   </header>
+
+  <aside class="quick-cta" aria-label="UnderBlue">
+    <img class="quick-icon" src="{up}assets/apple-touch-icon.png" width="56" height="56" alt="">
+    <p><strong>{e(ui["cta_h"])}</strong><br><span class="muted small">{e(UI[key]["badge_note"])}</span></p>
+    {cta_badge}
+  </aside>
 
 {body}
 
