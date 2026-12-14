@@ -120,7 +120,7 @@ UI = {
     "es": {
         "badge_note": "Prueba gratis · Sin cuenta · Procesado en tu dispositivo",
         "h1": 'Corrige el color de tus fotos y vídeos submarinos', "desc": 'Arregla fotos y vídeos submarinos azules o verdes en iPhone y Mac. UnderBlue devuelve el color natural en tu dispositivo, sin cuenta. Pruébala gratis.',
-        "title": "UnderBlue — Corrige el color de tus fotos y vídeos submarinos (iPhone y Mac)",
+        "title": "UnderBlue — Corrige el color de fotos y vídeos submarinos",
         "mac_name": "UnderBlue para Mac", "soon": "muy pronto",
         "mac_p": "Corrige toda una inmersión en un solo lote. Fotos y vídeos juntos, en tu Mac.",
         "mac_alt": "UnderBlue para Mac corrigiendo un lote de fotos y vídeos de buceo",
