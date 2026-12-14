@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
 <defs>
 <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3c9"/><stop offset="1" stop-color="#0b4a5c"/></linearGradient>
-<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb08a"/><stop offset="1" stop-color="#c2405a"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ee6e0"/><stop offset=".55" stop-color="#2f9fbd"/><stop offset="1" stop-color="#11506b"/></linearGradient>
 <clipPath id="c"><rect width="640" height="320" rx="28"/></clipPath>
 <clipPath id="f"><circle cx="390" cy="160" r="92"/></clipPath>
 <g id="fish"><path d="M50 0L84-28V28z"/><path d="M-14-30q16-24 34 0z"/><ellipse rx="60" ry="34"/></g>
@@ -10,11 +10,11 @@
 <rect width="640" height="320" fill="url(#w)"/>
 <g fill="#fff" opacity=".1"><path d="M150 0h60L130 320H40z"/><path d="M470 0h50l40 320H450z"/></g>
 <path d="M0 282Q160 258 320 280T640 272V320H0z" fill="#3f8a8c"/>
-<use href="#fish" transform="translate(400 170) scale(.9)" fill="#3f8a8c"/>
+<use href="#fish" transform="translate(470 176) scale(.9)" fill="#3f8a8c"/>
 <g clip-path="url(#f)">
-<rect x="290" y="60" width="200" height="200" fill="url(#r)" opacity=".55"/>
-<use href="#fish" transform="translate(400 170) scale(.9)" fill="#ff8c42"/>
-<path d="M0 282Q160 258 320 280T640 272V320H0z" fill="#e9b48f"/>
+<rect x="290" y="60" width="200" height="200" fill="url(#r)"/><rect x="290" y="60" width="200" height="200" fill="#ff6b5a" opacity=".12"/>
+<use href="#fish" transform="translate(470 176) scale(.9)" fill="#ff8c42"/>
+<path d="M0 282Q160 258 320 280T640 272V320H0z" fill="#e9d3a1"/>
 </g>
 <circle cx="390" cy="160" r="92" fill="none" stroke="#10262d" stroke-width="14"/>
 <circle cx="390" cy="160" r="104" fill="none" stroke="#ff4d4d" stroke-width="10"/>
