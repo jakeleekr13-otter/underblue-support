@@ -31,10 +31,10 @@ SISTER_APP = "https://apps.apple.com/app/id6813368660"
 MAC_APP_STORE = "https://apps.apple.com/app/id6824797138"
 ROOT = Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "_build" / "guides"
-GUIDE_ORDER = ["underwater-photo-tips", "underwater-video-tips",
-               "smartphone-underwater-housing", "action-camera-underwater",
+GUIDE_ORDER = ["underwater-photo-tips", "underwater-video-tips", "snorkeling-photo-tips",
+               "smartphone-underwater-housing", "action-camera-underwater", "underwater-red-filter",
                "underwater-color-correction-apps", "fix-blue-green-underwater-photos",
-               "batch-underwater-photos-mac"]
+               "underwater-video-color-correction", "batch-underwater-photos-mac"]
 
 # key: url dir, html lang, metadata name, captions.json key, og locale
 LOCALES = [

@@ -1,7 +1,7 @@
 {
   "published": "2026-11-02",
   "ui": {
-    "hub_desc": "Guías para mejorar tus fotos y vídeos submarinos: consejos de grabación, carcasas para móvil, cámaras de acción, cómo corregir fotos azules o verdes y una comparativa de apps de color.",
+    "hub_desc": "Guías para mejorar tus fotos y vídeos submarinos: consejos de grabación y snorkel, carcasas para móvil, cámaras de acción, filtros rojos, cómo corregir fotos y vídeos azules y una comparativa de apps de color.",
     "guides_h": "Guías de fotografía y vídeo submarinos",
     "more": "Más guías",
     "cta_h": "Corrige el color con UnderBlue",
@@ -473,6 +473,288 @@
       ],
       "cta": "Corrige una inmersión entera en un solo lote con UnderBlue para Mac.",
       "cta_p": "UnderBlue para Mac corrige el color de fotos y vídeos submarinos en un solo lote. Arrastra una carpeta, elige un efecto y pulsa Corregir. Todo se procesa en tu Mac. Puedes probarla gratis."
+    },
+    "snorkeling-photo-tips": {
+      "published": "2026-12-14",
+      "title": "Fotos de snorkel con el móvil: consejos | UnderBlue",
+      "description": "Cómo hacer mejores fotos de snorkel con el móvil o una cámara de acción: protégelo, acércate, aprovecha el sol y corrige el color después.",
+      "h1": "Consejos para hacer fotos de snorkel con el móvil o una cámara de acción",
+      "intro": [
+        "El snorkel es una de las formas más fáciles de hacer fotos submarinas. El agua es poco profunda, hay mucha luz y no necesitas equipo de buceo.",
+        "Estos consejos te ayudan a volver con fotos más nítidas y con más color, y a cuidar de ti y del arrecife."
+      ],
+      "sections": [
+        {
+          "h": "Primero, protege el móvil",
+          "p": [
+            "La resistencia al agua de un móvil se prueba en agua dulce y en condiciones de laboratorio. El agua salada, las olas y la presión son otra cosa. Usa una carcasa adecuada o una funda estanca probada, y pruébala en un lavabo antes del viaje."
+          ],
+          "ul": [
+            "Sujeta el móvil o la cámara a la muñeca con una correa.",
+            "Las pantallas táctiles no funcionan bien bajo el agua. Aprende qué botón hace la foto antes de entrar.",
+            "Limpia la ventana para que no tenga gotas ni huellas."
+          ]
+        },
+        {
+          "h": "Flota quieto y luego dispara",
+          "p": [
+            "Aletear y respirar por el tubo hacen que la cámara se mueva. Deja de aletear, flota y haz la foto cuando estés quieto. Haz varias fotos de cada sujeto o usa el modo ráfaga."
+          ]
+        },
+        {
+          "h": "Acércate",
+          "p": [
+            "Cuanta menos agua haya entre el objetivo y el sujeto, más color y detalle conservas. Acércate en lugar de usar el zoom. Espera a que los peces vengan a ti en vez de perseguirlos."
+          ]
+        },
+        {
+          "h": "Aprovecha el sol",
+          "ul": [
+            "Haz snorkel en días soleados, hacia el mediodía, para tener más luz.",
+            "Ten el sol a tu espalda o a un lado.",
+            "Fotografía a los peces un poco desde abajo para tener un fondo azul y más contraste."
+          ]
+        },
+        {
+          "h": "Evita los reflejos de la superficie",
+          "p": [
+            "Si sujetas la cámara justo en la superficie, suelen salir burbujas, olas y reflejos. Mete la cámara al menos un palmo por debajo de la superficie y deja el objetivo totalmente sumergido."
+          ]
+        },
+        {
+          "h": "Prueba una foto medio dentro, medio fuera",
+          "p": [
+            "Una foto partida (over-under) muestra el cielo arriba y el arrecife abajo en una sola imagen. Sale mejor en días tranquilos, con agua poco profunda y transparente."
+          ],
+          "ul": [
+            "Una carcasa con una ventana grande y redonda (domo) hace mucho más fácil la línea entre el agua y el aire.",
+            "Sujeta la cámara mitad dentro y mitad fuera del agua, con la línea en el centro.",
+            "Moja la ventana para que las gotas resbalen y haz muchas fotos."
+          ]
+        },
+        {
+          "h": "Fotos de tus acompañantes",
+          "ul": [
+            "Pide a tu acompañante que baje un poco y nade despacio hacia la cámara.",
+            "Gafas sin vaho y caras relajadas dan mejores retratos.",
+            "Dispara desde un lado o un poco desde abajo, no desde arriba hacia su espalda."
+          ]
+        },
+        {
+          "h": "Seguridad y cuidado del arrecife",
+          "ul": [
+            "No te pongas de pie sobre el coral ni toques la vida marina.",
+            "Haz snorkel con un compañero y vigila las corrientes y las embarcaciones.",
+            "No dejes que una foto te aleje más de lo que tenías pensado."
+          ]
+        },
+        {
+          "h": "Azul y verde es normal",
+          "p": [
+            "Incluso en aguas poco profundas, la luz roja desaparece rápido. Es normal que las fotos de snorkel salgan azules o verdes. Puedes recuperar el color cuando salgas del agua."
+          ]
+        }
+      ],
+      "cta": "Las fotos y vídeos de snorkel suelen salir azules o verdes. Con UnderBlue, unos toques bastan para recuperar el color de los peces, el coral y la arena."
+    },
+    "underwater-red-filter": {
+      "published": "2026-12-14",
+      "title": "Filtro rojo submarino: cuándo usarlo | UnderBlue",
+      "description": "Qué hace un filtro rojo o magenta bajo el agua, cuándo ayuda y cuándo empeora la imagen, y cómo se compara con corregir el color después de la inmersión.",
+      "h1": "Filtro rojo para fotos y vídeos submarinos: cuándo usarlo",
+      "intro": [
+        "Muchos buceadores ponen un filtro rojo en la cámara de acción o en la carcasa del móvil. Puede recuperar colores cálidos, pero solo en las condiciones adecuadas.",
+        "Esta guía explica qué hacen los filtros de color, cuándo usarlos y cuándo es mejor corregir el color después de la inmersión."
+      ],
+      "sections": [
+        {
+          "h": "Qué hace un filtro rojo",
+          "p": [
+            "El agua absorbe primero la luz roja, así que la escena que ve la cámara es sobre todo azul. Un filtro rojo bloquea parte de la luz azul y verde. Después, el balance de blancos de la cámara equilibra la imagen y aparecen más tonos cálidos en la foto.",
+            "Un filtro no puede crear la luz roja que ya no está. Solo cambia el equilibrio de la luz que queda."
+          ]
+        },
+        {
+          "h": "¿Rojo o magenta?",
+          "ul": [
+            "Los filtros rojos son para agua azul, como los mares tropicales transparentes.",
+            "Los filtros magenta son para agua verde, como lagos, canteras y muchos mares templados.",
+            "Un filtro rojo en agua verde suele dar un aspecto turbio y marrón."
+          ]
+        },
+        {
+          "h": "La profundidad importa",
+          "p": [
+            "Cada filtro está pensado para un rango de profundidad. Consulta el rango que indica el fabricante.",
+            "En los primeros metros todavía hay mucha luz roja. Ahí un filtro puede dejar la imagen demasiado roja o rosa. A mucha profundidad casi no queda rojo, y el filtro sobre todo oscurece la imagen."
+          ]
+        },
+        {
+          "h": "Un filtro resta luz",
+          "p": [
+            "Un filtro bloquea parte de la luz que llega a la cámara. En aguas con poca luz eso puede traer más ruido, imágenes menos nítidas y velocidades de obturación más lentas. Los filtros funcionan mejor en agua clara y luminosa."
+          ]
+        },
+        {
+          "h": "Quítalo si usas focos",
+          "p": [
+            "Un foco de vídeo o un flash añade luz de todos los colores, también roja. Con un filtro rojo puesto, los sujetos cercanos iluminados se vuelven rojos o rosas. Usa filtro o focos, no las dos cosas."
+          ]
+        },
+        {
+          "h": "¿Filtro o corregir después?",
+          "table": {
+            "head": [
+              "",
+              "Filtro rojo",
+              "Filtro magenta",
+              "Corregir después"
+            ],
+            "rows": [
+              [
+                "Ideal para",
+                "Agua azul",
+                "Agua verde",
+                "Cualquier agua"
+              ],
+              [
+                "Profundidad",
+                "Solo el rango del fabricante",
+                "Solo el rango del fabricante",
+                "Cualquiera"
+              ],
+              [
+                "Equipo extra",
+                "Sí",
+                "Sí",
+                "No"
+              ],
+              [
+                "Inconveniente",
+                "Demasiado rojo en poca profundidad",
+                "Demasiado rosa en agua azul",
+                "Las tomas muy profundas o lejanas conservan menos color"
+              ]
+            ]
+          },
+          "p_after": [
+            "Muchos buceadores hacen las dos cosas: un filtro a la profundidad adecuada para empezar mejor y un pequeño retoque después."
+          ]
+        },
+        {
+          "h": "Si grabaste con filtro",
+          "p": [
+            "Las fotos y vídeos con filtro suelen verse mejor, pero pueden seguir algo azules o demasiado rojos cerca de la superficie. Al corregirlos, empieza con un ajuste suave y compáralo con el original antes de guardar."
+          ]
+        }
+      ],
+      "cta": "¿Sin filtro, con el filtro equivocado o con un vídeo que cambia de profundidad? UnderBlue corrige el color de tus fotos y vídeos submarinos después de la inmersión, sin equipo extra."
+    },
+    "underwater-video-color-correction": {
+      "published": "2026-12-14",
+      "title": "Corregir el color de vídeos submarinos: 3 formas | UnderBlue",
+      "description": "Tres formas de arreglar vídeos submarinos azules o verdes: la app Fotos del iPhone, un editor de vídeo o una app de corrección de color.",
+      "h1": "Cómo corregir el color de un vídeo submarino",
+      "intro": [
+        "Los vídeos submarinos suelen salir azules o verdes, y el color puede cambiar mientras nadas. Corregir un vídeo es más difícil que corregir una foto, porque el resultado tiene que verse bien en todo el clip.",
+        "Aquí tienes tres formas de hacerlo, de la más rápida a la más detallada, y los problemas que conviene vigilar."
+      ],
+      "sections": [
+        {
+          "h": "Por qué cuesta más corregir un vídeo submarino",
+          "ul": [
+            "El color cambia con la profundidad y con la distancia al sujeto, así que un clip puede empezar cálido y acabar azul.",
+            "El balance de blancos automático de la cámara puede cambiar durante el clip.",
+            "Un ajuste que queda bien en un fotograma puede verse mal unos segundos después.",
+            "Las correcciones fuertes hacen más visibles el ruido y el parpadeo."
+          ]
+        },
+        {
+          "h": "Antes de empezar",
+          "ul": [
+            "Guarda el clip original. Trabaja con una copia o usa un editor que permita deshacer.",
+            "Recorta primero el clip para corregir solo la parte que vas a conservar.",
+            "Revisa varios fotogramas: el principio, el medio y el final."
+          ]
+        },
+        {
+          "h": "1. La app Fotos del iPhone",
+          "p": [
+            "Abre el vídeo en Fotos, toca Editar y usa los ajustes. Sube la calidez para añadir tonos cálidos. Si el clip se ve verde, mueve el matiz hacia el magenta. Después sube un poco el contraste.",
+            "Estos ajustes se aplican igual a todo el clip. Sirven para clips cortos grabados a una sola profundidad, pero no siguen los cambios de color dentro del clip."
+          ]
+        },
+        {
+          "h": "2. Un editor de vídeo",
+          "p": [
+            "Editores como DaVinci Resolve o Final Cut Pro dan el máximo control. Puedes fijar el balance de blancos con un cuentagotas, ajustar ruedas de color y curvas, y usar fotogramas clave para que la corrección cambie con el tiempo.",
+            "Es la mejor opción para un vídeo final, pero lleva tiempo aprenderlo y aplicarlo a cada clip."
+          ]
+        },
+        {
+          "h": "3. Una app de corrección de color",
+          "p": [
+            "Una app de corrección de color pensada para imágenes submarinas hace casi todo el trabajo por ti. UnderBlue analiza el clip y mantiene la corrección estable de un fotograma a otro, para que el color no salte cuando cambia la escena.",
+            "Eliges un efecto, ajustas la intensidad y lo comparas con el original. También puedes afinarlo con los controles de Personalizado. El procesado se hace en tu iPhone o Mac, sin subir nada."
+          ]
+        },
+        {
+          "h": "¿Qué opción elegir?",
+          "table": {
+            "head": [
+              "",
+              "App Fotos",
+              "Editor de vídeo",
+              "App de corrección de color"
+            ],
+            "rows": [
+              [
+                "Tiempo",
+                "Poco",
+                "Mucho",
+                "Poco"
+              ],
+              [
+                "Control",
+                "Básico",
+                "Total",
+                "Efectos y controles"
+              ],
+              [
+                "Sigue los cambios de color del clip",
+                "No",
+                "Con fotogramas clave",
+                "Sí"
+              ],
+              [
+                "Ideal para",
+                "Clips cortos y uniformes",
+                "Vídeos finales",
+                "La mayoría de clips de buceo"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Consejos para un resultado natural",
+          "ul": [
+            "Corrige primero el balance de blancos, luego el contraste, y añade saturación al final.",
+            "Fíjate en la arena, una botella o una aleta blanca. Deben verse neutras, ni azules ni rosas.",
+            "Para antes de que la piel, el coral y los peces se vean demasiado naranjas.",
+            "Usa el mismo efecto en todos los clips de una misma inmersión para que el montaje sea coherente."
+          ]
+        },
+        {
+          "h": "Problemas habituales",
+          "ul": [
+            "Rosa o rojo cerca de la superficie: la corrección es demasiado fuerte para poca profundidad. Baja la intensidad.",
+            "Ruido en clips oscuros: en imágenes profundas o con poca luz queda poco color. Un ajuste más suave suele verse mejor.",
+            "Color que salta: la cámara cambió el balance de blancos durante el clip. Una corrección que siga el clip, o los fotogramas clave, lo resuelven.",
+            "Clips HDR que se ven distintos tras editarlos: comprueba que tu editor o app admite vídeo HDR."
+          ]
+        }
+      ],
+      "cta": "UnderBlue corrige vídeos submarinos en tu iPhone y mantiene el color estable en todo el clip. Con UnderBlue Pro admite vídeo 4K y HDR."
     }
   }
 }

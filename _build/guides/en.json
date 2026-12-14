@@ -1,7 +1,7 @@
 {
   "published": "2026-11-02",
   "ui": {
-    "hub_desc": "Guides for better underwater photos and videos: shooting tips, phone housings, action cameras, fixing blue or green photos, and color correction apps compared.",
+    "hub_desc": "Guides for better underwater photos and videos: shooting and snorkeling tips, phone housings, action cameras, red filters, fixing blue photos and video, and apps compared.",
     "guides_h": "Underwater photo and video guides",
     "more": "More guides",
     "cta_h": "Fix the color with UnderBlue",
@@ -473,6 +473,288 @@
       ],
       "cta": "Fix a whole dive in one batch with UnderBlue for Mac.",
       "cta_p": "UnderBlue for Mac corrects the color of underwater photos and videos in one batch. Drag in a folder, pick a look and press Correct. Processing stays on your Mac. You can try it for free."
+    },
+    "snorkeling-photo-tips": {
+      "published": "2026-12-14",
+      "title": "Snorkeling Photo Tips: Better Shots with a Phone | UnderBlue",
+      "description": "How to take better snorkeling photos with a phone or action camera: protect the phone, get close, use the sun, try over-under shots and fix the color after.",
+      "h1": "Snorkeling photo tips: better shots with a phone or action camera",
+      "intro": [
+        "Snorkeling is one of the easiest ways to take underwater photos. The water is shallow, there is plenty of light, and you do not need dive gear.",
+        "These tips help you come back with clearer, more colorful photos, and keep you and the reef safe."
+      ],
+      "sections": [
+        {
+          "h": "Protect the phone first",
+          "p": [
+            "Water resistance on a phone is tested in fresh water under lab conditions. Salt water, waves and pressure are different. Use a proper housing or a tested waterproof pouch, and test it in a sink before the trip."
+          ],
+          "ul": [
+            "Attach the phone or camera to your wrist with a strap.",
+            "Touchscreens do not work well under water. Learn which button takes a photo before you get in.",
+            "Wipe the window so there are no drops or fingerprints."
+          ]
+        },
+        {
+          "h": "Float still, then shoot",
+          "p": [
+            "Kicking and breathing through a snorkel make the camera shake. Stop kicking, float, and take the photo when you are still. Take several shots of each subject, or use burst mode."
+          ]
+        },
+        {
+          "h": "Get close",
+          "p": [
+            "The less water between the lens and the subject, the more color and detail you keep. Move closer instead of zooming. Wait for fish to come to you rather than chasing them."
+          ]
+        },
+        {
+          "h": "Use the sun",
+          "ul": [
+            "Snorkel on sunny days, around the middle of the day, for the most light.",
+            "Keep the sun behind you or to the side.",
+            "Shoot a little upward toward a fish for a blue background and more contrast."
+          ]
+        },
+        {
+          "h": "Avoid surface glare",
+          "p": [
+            "Holding the camera right at the surface often gives bubbles, waves and glare in the frame. Put the camera at least a hand's width below the surface, and keep the lens fully in the water."
+          ]
+        },
+        {
+          "h": "Try an over-under shot",
+          "p": [
+            "An over-under, or split, shot shows the sky above and the reef below in one photo. It works best on calm days in shallow, clear water."
+          ],
+          "ul": [
+            "A large, round housing window (a dome) makes the line between water and air much easier.",
+            "Hold the camera half in and half out of the water, with the line across the middle.",
+            "Wet the window so drops slide off, and take many shots."
+          ]
+        },
+        {
+          "h": "Photos of friends",
+          "ul": [
+            "Ask your friend to dive down a little and swim slowly toward the camera.",
+            "Clear masks and relaxed faces make better portraits.",
+            "Shoot from the side or slightly below, not straight down on their back."
+          ]
+        },
+        {
+          "h": "Stay safe and protect the reef",
+          "ul": [
+            "Never stand on coral or touch marine life.",
+            "Snorkel with a buddy, and watch for currents and boats.",
+            "Do not let a photo pull you further out than you planned."
+          ]
+        },
+        {
+          "h": "Expect blue and green, then fix it",
+          "p": [
+            "Even in shallow water, red light fades fast. Snorkeling photos often look blue or green, and that is normal. You can bring the color back after you are out of the water."
+          ]
+        }
+      ],
+      "cta": "Snorkeling photos and videos often come out blue or green. UnderBlue brings back the color of fish, coral and sand in a few taps."
+    },
+    "underwater-red-filter": {
+      "published": "2026-12-14",
+      "title": "Red Filter for Underwater Photos: When to Use It | UnderBlue",
+      "description": "What a red or magenta filter does under water, when it helps and when it hurts, and how it compares with fixing the color after the dive.",
+      "h1": "Red filter for underwater photos and video: when to use it",
+      "intro": [
+        "Many divers put a red filter on an action camera or phone housing. It can bring back warm color, but only in the right conditions.",
+        "This guide explains what color filters do, when to use them, and when it is better to fix the color after the dive."
+      ],
+      "sections": [
+        {
+          "h": "What a red filter does",
+          "p": [
+            "Water takes away red light first, so the scene the camera sees is mostly blue. A red filter blocks part of the blue and green light. The camera's white balance then balances the image, and more warm color shows up in the photo.",
+            "A filter cannot create red light that is no longer there. It only changes the balance of the light that is left."
+          ]
+        },
+        {
+          "h": "Red or magenta?",
+          "ul": [
+            "Red filters are for blue water, such as clear tropical seas.",
+            "Magenta filters are for green water, such as lakes, quarries and many temperate seas.",
+            "Using a red filter in green water often gives a muddy, brown look."
+          ]
+        },
+        {
+          "h": "Depth matters",
+          "p": [
+            "Each filter is made for a depth range. Check the range the maker gives.",
+            "In the top few meters there is still a lot of red light. A filter there can make the image too red or pink. Very deep, there is almost no red left, and the filter mostly makes the image darker."
+          ]
+        },
+        {
+          "h": "A filter costs light",
+          "p": [
+            "A filter blocks part of the light that reaches the camera. In dim water this can mean more noise, softer images and slower shutter speeds. Filters work best in bright, clear water."
+          ]
+        },
+        {
+          "h": "Take it off when you use lights",
+          "p": [
+            "A video light or strobe adds full-color light, including red. With a red filter on, close subjects lit by the light turn red or pink. Use either a filter or lights, not both."
+          ]
+        },
+        {
+          "h": "Filter or fix it later?",
+          "table": {
+            "head": [
+              "",
+              "Red filter",
+              "Magenta filter",
+              "Fix after the dive"
+            ],
+            "rows": [
+              [
+                "Best for",
+                "Blue water",
+                "Green water",
+                "Any water"
+              ],
+              [
+                "Depth",
+                "The maker's range only",
+                "The maker's range only",
+                "Any depth"
+              ],
+              [
+                "Extra gear",
+                "Yes",
+                "Yes",
+                "No"
+              ],
+              [
+                "Downside",
+                "Too red in shallow water",
+                "Too pink in blue water",
+                "Very deep, distant shots keep less color"
+              ]
+            ]
+          },
+          "p_after": [
+            "Many divers do both: a filter at the right depth for a better starting point, and a light touch-up afterwards."
+          ]
+        },
+        {
+          "h": "If you shot with a filter",
+          "p": [
+            "Filtered photos and videos often look better, but they can still be a little blue, or too red near the surface. When you correct them, start with a gentle setting and compare with the original before you save."
+          ]
+        }
+      ],
+      "cta": "No filter, wrong filter or a clip that changes depth? UnderBlue fixes the color of underwater photos and videos after the dive, with no extra gear."
+    },
+    "underwater-video-color-correction": {
+      "published": "2026-12-14",
+      "title": "Underwater Video Color Correction: 3 Ways | UnderBlue",
+      "description": "Three ways to fix blue or green underwater video: the iPhone Photos app, a desktop video editor or a color correction app. Steps, tips and common problems.",
+      "h1": "How to color correct underwater video",
+      "intro": [
+        "Underwater video often looks blue or green, and the color can change as you swim. Fixing video is harder than fixing a single photo, because the correction has to look right for the whole clip.",
+        "Here are three ways to do it, from quick to detailed, and the problems to watch for."
+      ],
+      "sections": [
+        {
+          "h": "Why underwater video is harder to fix",
+          "ul": [
+            "The color changes with depth and with the distance to the subject, so one clip can start warm and end blue.",
+            "The camera's auto white balance can shift during a clip.",
+            "A setting that looks right on one frame can look wrong a few seconds later.",
+            "Strong corrections can make noise and flicker more visible."
+          ]
+        },
+        {
+          "h": "Before you start",
+          "ul": [
+            "Keep the original clip. Work on a copy or use an editor that can undo.",
+            "Trim the clip first, so you only correct the part you will keep.",
+            "Check the clip on several frames: the start, the middle and the end."
+          ]
+        },
+        {
+          "h": "1. The Photos app on iPhone",
+          "p": [
+            "Open the video in Photos, tap Edit, then use the adjustments. Raise Warmth to add warm color. If the clip looks green, move Tint toward magenta. Then raise Contrast a little.",
+            "These adjustments apply to the whole clip in the same way. This works for short clips taken at one depth. It does not follow color changes within the clip."
+          ]
+        },
+        {
+          "h": "2. A desktop video editor",
+          "p": [
+            "Editors such as DaVinci Resolve or Final Cut Pro give you the most control. You can set white balance with a picker, adjust color wheels and curves, and use keyframes so the correction changes over time.",
+            "This is the best choice for a finished film, but it takes time to learn and to do for every clip."
+          ]
+        },
+        {
+          "h": "3. A color correction app",
+          "p": [
+            "A color correction app made for underwater footage does most of the work for you. UnderBlue analyzes the clip and keeps the correction steady from frame to frame, so the color does not jump as the scene changes.",
+            "You pick a look, set the strength and compare with the original. You can also fine-tune it with Custom sliders. Processing stays on your iPhone or Mac, with no upload."
+          ]
+        },
+        {
+          "h": "Which way should you choose?",
+          "table": {
+            "head": [
+              "",
+              "Photos app",
+              "Video editor",
+              "Color correction app"
+            ],
+            "rows": [
+              [
+                "Time",
+                "Short",
+                "Long",
+                "Short"
+              ],
+              [
+                "Control",
+                "Basic",
+                "Full",
+                "Looks and sliders"
+              ],
+              [
+                "Follows color changes in a clip",
+                "No",
+                "With keyframes",
+                "Yes"
+              ],
+              [
+                "Best for",
+                "Short, even clips",
+                "Finished films",
+                "Most dive clips"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Tips for a natural result",
+          "ul": [
+            "Fix white balance first, then contrast, and add saturation last.",
+            "Look at sand, a tank or a white fin. They should look neutral, not blue or pink.",
+            "Stop before skin, coral and fish look too orange.",
+            "Use one look for all the clips from the same dive, so the edit feels consistent."
+          ]
+        },
+        {
+          "h": "Common problems",
+          "ul": [
+            "Pink or red near the surface: the correction is too strong for shallow water. Lower the strength.",
+            "Noise in dark clips: deep or dim footage has little color left. A gentler setting usually looks better.",
+            "Color that jumps: the camera changed white balance during the clip. A correction that follows the clip, or keyframes, fixes this.",
+            "HDR clips that look different after editing: check that your editor or app supports HDR video."
+          ]
+        }
+      ],
+      "cta": "UnderBlue corrects underwater video on your iPhone and keeps the color steady through the whole clip. It supports 4K and HDR video with UnderBlue Pro."
     }
   }
 }
