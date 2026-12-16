@@ -29,14 +29,14 @@ SISTER_APP = "https://apps.apple.com/app/id6813368660"
 # The Mac app is a separate App Store record. Set its link when it is live;
 # the Mac section then shows a Mac App Store badge instead of "coming soon".
 MAC_APP_STORE = "https://apps.apple.com/app/id6824797138"
-# App Store Connect campaign provider token (App Analytics > Campaigns). Empty until Jake fills it in:
+# App Store Connect campaign provider token (App Analytics > Campaigns). One per developer account:
 # Apple counts a campaign (ct) only when the link also carries pt.
-APPLE_PROVIDER_TOKEN = ""
+APPLE_PROVIDER_TOKEN = "128472423"
 
 
 def store_link(url, campaign):
     """App Store link tagged with the page it sits on, so App Analytics shows which page sent the install."""
-    params = ([("pt", APPLE_PROVIDER_TOKEN)] if APPLE_PROVIDER_TOKEN else []) + [("ct", campaign[:40])]
+    params = ([("pt", APPLE_PROVIDER_TOKEN)] if APPLE_PROVIDER_TOKEN else []) + [("ct", campaign[:40]), ("mt", "8")]
     return url + "?" + "&amp;".join(f"{k}={v}" for k, v in params)
 ROOT = Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "_build" / "guides"
