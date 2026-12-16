@@ -29,6 +29,15 @@ SISTER_APP = "https://apps.apple.com/app/id6813368660"
 # The Mac app is a separate App Store record. Set its link when it is live;
 # the Mac section then shows a Mac App Store badge instead of "coming soon".
 MAC_APP_STORE = "https://apps.apple.com/app/id6824797138"
+# App Store Connect campaign provider token (App Analytics > Campaigns). Empty until Jake fills it in:
+# Apple counts a campaign (ct) only when the link also carries pt.
+APPLE_PROVIDER_TOKEN = ""
+
+
+def store_link(url, campaign):
+    """App Store link tagged with the page it sits on, so App Analytics shows which page sent the install."""
+    params = ([("pt", APPLE_PROVIDER_TOKEN)] if APPLE_PROVIDER_TOKEN else []) + [("ct", campaign[:40])]
+    return url + "?" + "&amp;".join(f"{k}={v}" for k, v in params)
 ROOT = Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "_build" / "guides"
 GUIDE_ORDER = ["underwater-photo-tips", "underwater-video-tips", "snorkeling-photo-tips",
@@ -341,7 +350,7 @@ def page(loc, md, captions, guides):
     intro_html = "\n".join(f"    <p>{e(p)}</p>" for p in intro)
     if MAC_APP_STORE:
         mac_h = ui["mac_name"]
-        mac_badge = (f'\n    <a class="badge" href="{MAC_APP_STORE}"><img src="{up}assets/badges/mac-{key}.svg" '
+        mac_badge = (f'\n    <a class="badge" href="{store_link(MAC_APP_STORE, f"home-{key}-mac")}"><img src="{up}assets/badges/mac-{key}.svg" '
                      'width="220" height="55" alt="Download on the Mac App Store"></a>')
     else:
         mac_h, mac_badge = f'{ui["mac_name"]} — {ui["soon"]}', ""
@@ -401,7 +410,7 @@ def page(loc, md, captions, guides):
   <section class="hero">
     <h1>{e(h1)}</h1>
     <p class="lead">{e(promo)}</p>
-    <a class="badge" href="{APP_STORE}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
+    <a class="badge" href="{store_link(APP_STORE, f"home-{key}-top")}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
     <p class="muted small badge-note">{e(ui["badge_note"])}</p>
     <p class="mac-link"><a href="#mac">{e(ui["mac_link"])}</a></p>
     <img class="hero-img" src="{up}assets/hero.jpg" width="1600" height="960" alt="{e(alts[0])}">
@@ -427,7 +436,7 @@ def page(loc, md, captions, guides):
 {guides_html}  <section class="card cta">
     <h2>{e(ui["cta_h"])}</h2>
     <p>{e(pricing)}</p>
-    <a class="badge" href="{APP_STORE}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
+    <a class="badge" href="{store_link(APP_STORE, f"home-{key}-bottom")}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
     <p class="muted small">{e(note)}</p>
   </section>
 
@@ -447,7 +456,7 @@ def page(loc, md, captions, guides):
 
   <section class="card sister">
     <h2>{e(ui["sister_h"])}</h2>
-    <p><a href="{SISTER_APP}">Bubbly Dive Logbook</a> — {e(ui["sister_p"])}</p>
+    <p><a href="{store_link(SISTER_APP, 'underblue-site')}">Bubbly Dive Logbook</a> — {e(ui["sister_p"])}</p>
   </section>
   </main>
 
@@ -470,10 +479,10 @@ def guide_page(loc, slug, guides):
     up = "../" * path.count("/")
     # A guide with "app": "mac" sends its call to action to the Mac App Store.
     if g.get("app") == "mac":
-        cta_badge = (f'<a class="badge" href="{MAC_APP_STORE}"><img src="{up}assets/badges/mac-{key}.svg" '
+        cta_badge = (f'<a class="badge" href="{store_link(MAC_APP_STORE, f"{key}-{slug}")}"><img src="{up}assets/badges/mac-{key}.svg" '
                      'width="220" height="55" alt="Download on the Mac App Store"></a>')
     else:
-        cta_badge = (f'<a class="badge" href="{APP_STORE}"><img src="{up}assets/badges/{key}.svg" '
+        cta_badge = (f'<a class="badge" href="{store_link(APP_STORE, f"{key}-{slug}")}"><img src="{up}assets/badges/{key}.svg" '
                      'width="180" height="60" alt="Download on the App Store"></a>')
     have = [l for l in LOCALES if l[0] in guides and slug in guides[l[0]]["guides"]]
     alternates = "\n".join(
@@ -694,7 +703,7 @@ def hub_page(loc, guides):
   <section class="card cta">
     <h2>{e(ui["cta_h"])}</h2>
     <p>{e(ui["cta_p"])}</p>
-    <a class="badge" href="{APP_STORE}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
+    <a class="badge" href="{store_link(APP_STORE, f"hub-{key}")}"><img src="{up}assets/badges/{key}.svg" width="180" height="60" alt="Download on the App Store"></a>
   </section>
   </main>
 
