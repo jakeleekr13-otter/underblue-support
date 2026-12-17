@@ -32,6 +32,11 @@ MAC_APP_STORE = "https://apps.apple.com/app/id6824797138"
 # App Store Connect campaign provider token (App Analytics > Campaigns). One per developer account:
 # Apple counts a campaign (ct) only when the link also carries pt.
 APPLE_PROVIDER_TOKEN = "128472423"
+# Sitemap <lastmod> for pages whose date is not in the guide JSON files.
+# Update LANDING_MODIFIED when the landing copy changes, and PAGES_MODIFIED
+# when support/ or privacy/ change, so crawlers see which pages are new.
+LANDING_MODIFIED = "2026-12-16"
+PAGES_MODIFIED = "2026-11-18"
 
 
 def store_link(url, campaign):
@@ -44,6 +49,21 @@ GUIDE_ORDER = ["underwater-photo-tips", "underwater-video-tips", "snorkeling-pho
                "smartphone-underwater-housing", "action-camera-underwater", "underwater-red-filter",
                "underwater-color-correction-apps", "fix-blue-green-underwater-photos",
                "underwater-video-color-correction", "batch-underwater-photos-mac"]
+
+# Two or three guides on the same topic, linked inside each guide's article.
+# The "More guides" list after the article still links every guide.
+RELATED = {
+    "underwater-photo-tips": ["fix-blue-green-underwater-photos", "underwater-red-filter", "snorkeling-photo-tips"],
+    "underwater-video-tips": ["underwater-video-color-correction", "action-camera-underwater", "underwater-red-filter"],
+    "snorkeling-photo-tips": ["smartphone-underwater-housing", "underwater-photo-tips", "fix-blue-green-underwater-photos"],
+    "smartphone-underwater-housing": ["snorkeling-photo-tips", "underwater-photo-tips", "underwater-video-tips"],
+    "action-camera-underwater": ["underwater-red-filter", "underwater-video-color-correction", "underwater-video-tips"],
+    "underwater-red-filter": ["fix-blue-green-underwater-photos", "underwater-video-color-correction", "action-camera-underwater"],
+    "underwater-color-correction-apps": ["fix-blue-green-underwater-photos", "underwater-video-color-correction", "batch-underwater-photos-mac"],
+    "fix-blue-green-underwater-photos": ["underwater-color-correction-apps", "underwater-red-filter", "underwater-photo-tips"],
+    "underwater-video-color-correction": ["underwater-video-tips", "underwater-color-correction-apps", "batch-underwater-photos-mac"],
+    "batch-underwater-photos-mac": ["underwater-color-correction-apps", "fix-blue-green-underwater-photos", "underwater-video-color-correction"],
+}
 
 # key: url dir, html lang, metadata name, captions.json key, og locale
 LOCALES = [
@@ -289,6 +309,12 @@ def strip_tags(s):
     return re.sub(r"<[^>]+>", "", s.replace("<br>", " ")).strip()
 
 
+def guide_dates(data, g):
+    """(published, modified) of one guide, as in its Article JSON-LD."""
+    published = g.get("published", data["published"])
+    return published, g.get("modified", data.get("modified", published))
+
+
 def load_guides():
     out = {}
     for loc in LOCALES:
@@ -500,8 +526,8 @@ def guide_page(loc, slug, guides):
         "headline": g["h1"], "description": g["description"], "inLanguage": lang,
         "image": f"{SITE}/assets/og.jpg", "mainEntityOfPage": url,
         # A guide can carry its own dates; otherwise the file's dates apply.
-        "datePublished": g.get("published", data["published"]),
-        "dateModified": g.get("modified", data.get("modified", g.get("published", data["published"]))),
+        "datePublished": guide_dates(data, g)[0],
+        "dateModified": guide_dates(data, g)[1],
         "author": {"@type": "Organization", "name": "Enheart"},
         "publisher": {"@type": "Organization", "name": "Enheart"},
         "about": {"@type": "SoftwareApplication", "name": "UnderBlue", "operatingSystem": "iOS, macOS",
@@ -532,6 +558,13 @@ def guide_page(loc, slug, guides):
         return "  <section>\n" + "\n".join(out) + "\n  </section>"
 
     body = "\n\n".join(block(sec) for sec in g["sections"])
+    rel_items = "\n".join(
+        f'      <li><a href="{up}{rel}guides/{s}/">{e(data["guides"][s]["h1"])}</a></li>'
+        for s in RELATED.get(slug, []) if s in data["guides"]
+    )
+    if rel_items:
+        body += (f'\n\n  <section class="related">\n    <h2>{e(ui["related"])}</h2>\n'
+                 f'    <ul>\n{rel_items}\n    </ul>\n  </section>')
     intro = "\n".join(f'    <p class="lead">{e(t)}</p>' for t in g["intro"])
     more = guide_list(key, guides, up, skip=slug)
     return f"""<!doctype html>
@@ -721,16 +754,22 @@ def sitemap(guides):
     alt = "".join(
         f'\n    <xhtml:link rel="alternate" hreflang="{l[2]}" href="{SITE}/{l[1]}"/>' for l in LOCALES
     )
+    def lastmod(d):
+        return f"\n    <lastmod>{d}</lastmod>"
+
     rows = []
     for u in urls:
-        extra = alt if u in urls[:len(LOCALES)] else ""
-        rows.append(f"  <url>\n    <loc>{u}</loc>{extra}\n  </url>")
+        landing = u in urls[:len(LOCALES)]
+        extra = alt if landing else ""
+        rows.append(f"  <url>\n    <loc>{u}</loc>{lastmod(LANDING_MODIFIED if landing else PAGES_MODIFIED)}{extra}\n  </url>")
     hubs = [l for l in LOCALES if l[0] in guides]
     halt = "".join(
         f'\n    <xhtml:link rel="alternate" hreflang="{l[2]}" href="{SITE}/{l[1]}guides/"/>' for l in hubs
     )
     for l in hubs:
-        rows.append(f"  <url>\n    <loc>{SITE}/{l[1]}guides/</loc>{halt}\n  </url>")
+        data = guides[l[0]]
+        newest = max(guide_dates(data, g)[1] for g in data["guides"].values())
+        rows.append(f"  <url>\n    <loc>{SITE}/{l[1]}guides/</loc>{lastmod(newest)}{halt}\n  </url>")
     for slug in GUIDE_ORDER:
         have = [l for l in LOCALES if l[0] in guides and slug in guides[l[0]]["guides"]]
         galt = "".join(
@@ -738,7 +777,9 @@ def sitemap(guides):
             for l in have
         )
         for l in have:
-            rows.append(f"  <url>\n    <loc>{SITE}/{l[1]}guides/{slug}/</loc>{galt}\n  </url>")
+            data = guides[l[0]]
+            mod = guide_dates(data, data["guides"][slug])[1]
+            rows.append(f"  <url>\n    <loc>{SITE}/{l[1]}guides/{slug}/</loc>{lastmod(mod)}{galt}\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")

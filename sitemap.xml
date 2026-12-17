@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://underblue.enheart.me/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/"/>
@@ -11,6 +12,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/"/>
@@ -20,6 +22,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/"/>
@@ -29,6 +32,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/"/>
@@ -38,6 +42,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/"/>
@@ -47,6 +52,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/"/>
@@ -56,12 +62,15 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/support/</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://underblue.enheart.me/privacy/</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
@@ -71,6 +80,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
@@ -80,6 +90,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
@@ -89,6 +100,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
@@ -98,6 +110,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
@@ -107,6 +120,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/"/>
@@ -116,6 +130,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/underwater-photo-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-photo-tips/"/>
@@ -125,6 +140,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/underwater-photo-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-photo-tips/"/>
@@ -134,6 +150,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/underwater-photo-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-photo-tips/"/>
@@ -143,6 +160,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/underwater-photo-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-photo-tips/"/>
@@ -152,6 +170,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/underwater-photo-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-photo-tips/"/>
@@ -161,6 +180,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/underwater-photo-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-photo-tips/"/>
@@ -170,6 +190,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/underwater-video-tips/</loc>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-tips/"/>
@@ -179,6 +200,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/underwater-video-tips/</loc>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-tips/"/>
@@ -188,6 +210,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/underwater-video-tips/</loc>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-tips/"/>
@@ -197,6 +220,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/underwater-video-tips/</loc>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-tips/"/>
@@ -206,6 +230,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/underwater-video-tips/</loc>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-tips/"/>
@@ -215,6 +240,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/underwater-video-tips/</loc>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-tips/"/>
@@ -224,6 +250,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/snorkeling-photo-tips/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/"/>
@@ -233,6 +260,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/"/>
@@ -242,6 +270,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/"/>
@@ -251,6 +280,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/snorkeling-photo-tips/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/"/>
@@ -260,6 +290,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/snorkeling-photo-tips/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/"/>
@@ -269,6 +300,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/snorkeling-photo-tips/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/snorkeling-photo-tips/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/snorkeling-photo-tips/"/>
@@ -278,6 +310,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/smartphone-underwater-housing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/"/>
@@ -287,6 +320,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/"/>
@@ -296,6 +330,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/"/>
@@ -305,6 +340,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/smartphone-underwater-housing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/"/>
@@ -314,6 +350,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/smartphone-underwater-housing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/"/>
@@ -323,6 +360,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/smartphone-underwater-housing/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/smartphone-underwater-housing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/smartphone-underwater-housing/"/>
@@ -332,6 +370,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/action-camera-underwater/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/action-camera-underwater/"/>
@@ -341,6 +380,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/action-camera-underwater/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/action-camera-underwater/"/>
@@ -350,6 +390,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/action-camera-underwater/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/action-camera-underwater/"/>
@@ -359,6 +400,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/action-camera-underwater/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/action-camera-underwater/"/>
@@ -368,6 +410,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/action-camera-underwater/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/action-camera-underwater/"/>
@@ -377,6 +420,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/action-camera-underwater/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/action-camera-underwater/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/action-camera-underwater/"/>
@@ -386,6 +430,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/underwater-red-filter/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-red-filter/"/>
@@ -395,6 +440,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/underwater-red-filter/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-red-filter/"/>
@@ -404,6 +450,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/underwater-red-filter/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-red-filter/"/>
@@ -413,6 +460,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/underwater-red-filter/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-red-filter/"/>
@@ -422,6 +470,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/underwater-red-filter/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-red-filter/"/>
@@ -431,6 +480,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/underwater-red-filter/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-red-filter/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-red-filter/"/>
@@ -440,6 +490,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/underwater-color-correction-apps/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/"/>
@@ -449,6 +500,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/"/>
@@ -458,6 +510,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/"/>
@@ -467,6 +520,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/underwater-color-correction-apps/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/"/>
@@ -476,6 +530,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/underwater-color-correction-apps/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/"/>
@@ -485,6 +540,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/underwater-color-correction-apps/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-color-correction-apps/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-color-correction-apps/"/>
@@ -494,6 +550,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/"/>
@@ -503,6 +560,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/"/>
@@ -512,6 +570,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/"/>
@@ -521,6 +580,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/fix-blue-green-underwater-photos/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/"/>
@@ -530,6 +590,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/fix-blue-green-underwater-photos/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/"/>
@@ -539,6 +600,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/fix-blue-green-underwater-photos/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/fix-blue-green-underwater-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/fix-blue-green-underwater-photos/"/>
@@ -548,6 +610,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/underwater-video-color-correction/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-color-correction/"/>
@@ -557,6 +620,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/underwater-video-color-correction/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-color-correction/"/>
@@ -566,6 +630,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/underwater-video-color-correction/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-color-correction/"/>
@@ -575,6 +640,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/underwater-video-color-correction/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-color-correction/"/>
@@ -584,6 +650,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/underwater-video-color-correction/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-color-correction/"/>
@@ -593,6 +660,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/underwater-video-color-correction/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/underwater-video-color-correction/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/underwater-video-color-correction/"/>
@@ -602,6 +670,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/guides/batch-underwater-photos-mac/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/"/>
@@ -611,6 +680,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/"/>
@@ -620,6 +690,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/"/>
@@ -629,6 +700,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hans/guides/batch-underwater-photos-mac/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/"/>
@@ -638,6 +710,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/zh-hant/guides/batch-underwater-photos-mac/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/"/>
@@ -647,6 +720,7 @@
   </url>
   <url>
     <loc>https://underblue.enheart.me/es/guides/batch-underwater-photos-mac/</loc>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://underblue.enheart.me/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://underblue.enheart.me/ko/guides/batch-underwater-photos-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://underblue.enheart.me/ja/guides/batch-underwater-photos-mac/"/>
