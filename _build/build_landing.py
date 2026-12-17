@@ -23,6 +23,7 @@ from pathlib import Path
 # This github.io copy uses the same canonical, hreflang and sitemap URLs.
 # UNDERBLUE_SITE can set another address.
 SITE = os.environ.get("UNDERBLUE_SITE", "https://underblue.enheart.me").rstrip("/")
+NAVER_SITE_VERIFICATION = "43d8ad26a6beb90956e334e1559de20fb61f7ee1"
 APP_STORE = "https://apps.apple.com/app/id6815881625"
 # A sister app by the same seller (Enheart), linked from every landing page (Jake, 5 Nov 2026).
 SISTER_APP = "https://apps.apple.com/app/id6813368660"
@@ -354,6 +355,8 @@ def page(loc, md, captions, guides):
         alts = EN_CAPTIONS
     url = f"{SITE}/{rel}"
     up = "../" if rel else ""
+    # Naver Search Advisor checks ownership on the site's home page only.
+    naver = "" if rel else f'\n  <meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}">'
     alternates = "\n".join(
         f'  <link rel="alternate" hreflang="{l[2]}" href="{SITE}/{l[1]}">' for l in LOCALES
     ) + f'\n  <link rel="alternate" hreflang="x-default" href="{SITE}/">'
@@ -403,7 +406,7 @@ def page(loc, md, captions, guides):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(ui["title"])}</title>
   <meta name="description" content="{e(desc)}">
-  <meta name="keywords" content="{e(keywords)}">
+  <meta name="keywords" content="{e(keywords)}">{naver}
   <link rel="canonical" href="{url}">
 {alternates}
   <meta property="og:type" content="website">
