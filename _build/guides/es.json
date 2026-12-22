@@ -12,7 +12,7 @@
   },
   "guides": {
     "underwater-photo-tips": {
-      "modified": "2026-12-09",
+      "modified": "2026-12-22",
       "title": "Consejos de fotografía submarina: fotos más nítidas y con más color | UnderBlue",
       "description": "Consejos sencillos para hacer mejores fotos submarinas con el móvil o una cámara. Acércate, aprovecha la luz, evita las partículas en suspensión y corrige el color después de la inmersión.",
       "h1": "Consejos de fotografía submarina: fotos más nítidas y con más color",
@@ -44,12 +44,23 @@
           "No toques ni persigas nunca a la fauna marina."]},
         {"h": "Mantén limpio el objetivo", "p": [
           "Comprueba que el objetivo o el cristal de la carcasa no tengan gotas, burbujas ni huellas. Límpialo antes de entrar en el agua y vuelve a revisarlo bajo el agua."]},
+        {"h": "Elige la temporada y el lugar", "p": [
+          "La temperatura y la visibilidad del agua cambian según el lugar y la época del año. El color que puedes conservar también cambia."
+        ], "ul": [
+          "Caribe mexicano (Cozumel, Riviera Maya): agua cálida y clara casi todo el año, de unos 26 a 29 °C. Muy buena para fotos de arrecife.",
+          "Cenotes de Yucatán: agua dulce muy transparente, pero con poca luz dentro. Hacia el mediodía entran rayos de sol que dan fotos muy especiales.",
+          "Islas Canarias: Atlántico azul, de unos 18 °C en invierno a 24 °C a finales del verano.",
+          "Mediterráneo (Islas Medes, Cabo de Gata): unos 13 °C en invierno y 25 °C a finales del verano. En verano suele estar más claro que en primavera."
+        ], "p_after": [
+          "Después de lluvias fuertes, los ríos llevan sedimento al mar y la costa puede quedar turbia varios días. En el Caribe, la temporada de huracanes va de junio a noviembre. Deja pasar unos días antes de una inmersión para fotos."
+        ]},
         {"h": "Es normal que las fotos salgan azules o verdes", "p": [
           "Aunque tengas buena técnica, la mayoría de las fotos submarinas siguen saliendo azules o verdes. Es normal. Puedes corregir el color después de la inmersión."]}
       ],
       "cta": "Una foto azul no está perdida. Con UnderBlue, unos pocos toques devuelven el color a los arrecifes y a los peces."
     },
     "underwater-video-tips": {
+      "modified": "2026-12-22",
       "title": "Cómo grabar vídeo submarino: vídeos de buceo fluidos y llenos de color | UnderBlue",
       "description": "Cómo grabar mejor vídeo submarino con el móvil o una cámara de acción. Muévete despacio, mantén el pulso firme, haz clips cortos, acércate y corrige el color después de la inmersión.",
       "h1": "Cómo grabar vídeo submarino: fluido, estable y lleno de color",
@@ -70,6 +81,15 @@
           "Las cámaras de los móviles cambian el color y el brillo por sí solas mientras grabas. El color puede dar un salto cuando giras hacia el sol o hacia el arrecife. Si tu cámara permite bloquear la exposición, pruébalo."]},
         {"h": "Usa las luces con cuidado", "p": [
           "Una luz de vídeo devuelve el color de lo que está cerca de la cámara. Colócala lejos del objetivo y apúntala un poco más allá del sujeto. Así ilumina menos partículas y obtienes menos retrodispersión."]},
+        {"h": "¿Vertical u horizontal?", "p": [
+          "Decide dónde vas a publicar el vídeo antes de bucear. Cambia cómo sujetas la cámara."
+        ], "ul": [
+          "Instagram Reels, TikTok y YouTube Shorts son verticales (9:16). Sujeta la carcasa en vertical y deja al sujeto en el centro.",
+          "YouTube y la tele son horizontales (16:9). La mayoría de carcasas, bandejas y mangos están hechos para grabar así.",
+          "¿No lo tienes claro? Graba en horizontal y en 4K. Luego puedes recortar un vídeo vertical del centro. De un vídeo vertical no se puede sacar uno horizontal.",
+          "Corrige el color en el archivo original y después publícalo. Cada subida vuelve a comprimir el vídeo. Si corriges una copia comprimida, se notan más el ruido y las bandas de color.",
+          "Guarda el original. WhatsApp y otras apps de mensajes suelen enviar una copia más pequeña y comprimida."
+        ]},
         {"h": "Elige buenos ajustes", "ul": [
           "4K te da más detalle para trabajar.",
           "60 fps hace el movimiento más fluido y permite una cámara lenta suave.",
@@ -78,7 +98,7 @@
       "cta": "UnderBlue corrige el color de todo el clip y lo mantiene estable de un fotograma a otro. Conserva la frecuencia de fotogramas, la sincronización y el audio originales. También puede exportar vídeo HDR si el vídeo original y tu iPhone lo admiten."
     },
     "smartphone-underwater-housing": {
-      "modified": "2026-12-09",
+      "modified": "2026-12-22",
       "title": "Cómo usar una carcasa submarina para móvil | UnderBlue",
       "description": "Cómo usar una carcasa submarina para móvil en snorkel y buceo. Por qué no basta con un móvil resistente al agua, cómo comprobar que no hay fugas y cómo conseguir mejores fotos y vídeos.",
       "h1": "Cómo usar una carcasa submarina para móvil",
@@ -109,13 +129,20 @@
           "Comprueba si hay agua dentro durante los primeros minutos.",
           "Si ves agua, saca la carcasa del agua en cuanto sea seguro.",
           "Usa la cámara principal (1×) y apaga el flash. El flash puede reflejarse dentro de la carcasa."]},
+        {"h": "Agua fría y barcos al sol", "p": [
+          "La temperatura causa la mayoría de los problemas de vaho y de calor."
+        ], "ul": [
+          "En agua fría, como el Mediterráneo en invierno, el cristal se empaña con más facilidad. Cierra la carcasa en un lugar fresco y seco, y pon una pastilla antivaho.",
+          "En un barco en el Caribe, un teléfono dentro de una carcasa cerrada al sol puede calentarse demasiado. El iPhone puede apagar el flash o la cámara hasta que se enfríe. Entre inmersiones, déjala a la sombra o bajo una toalla mojada.",
+          "Una carcasa cerrada en una habitación con aire acondicionado puede empañarse por fuera en una cubierta caliente y húmeda. Deja que se adapte a la sombra y limpia el cristal."
+        ]},
         {"h": "Después de la inmersión", "p": [
           "Aclara la carcasa cerrada con agua dulce. Sécala antes de abrirla. Mantenla fuera del sol directo."]}
       ],
       "cta": "Las fotos y los vídeos hechos con una carcasa siguen saliendo azules o verdes. Ábrelos en UnderBlue desde tu fototeca, o compártelos con UnderBlue desde la app Fotos."
     },
     "action-camera-underwater": {
-      "modified": "2026-12-09",
+      "modified": "2026-12-22",
       "title": "Cámara de acción bajo el agua: qué revisar antes de bucear | UnderBlue",
       "description": "Antes de llevar una cámara de acción bajo el agua, revisa la profundidad máxima, las juntas, el vaho, la batería y los filtros de color. Después, corrige el color de tus imágenes en el iPhone.",
       "h1": "Cámara de acción bajo el agua: qué revisar antes de bucear",
@@ -146,6 +173,13 @@
           "Un filtro magenta es para el agua verde.",
           "En aguas muy poco profundas, un filtro puede dejar la imagen demasiado roja o rosa.",
           "Prueba primero el filtro y los ajustes de color en aguas poco profundas."]},
+        {"h": "Guantes, cenotes y días de varias inmersiones", "ul": [
+          "En agua fría quizá lleves guantes gruesos. Practica los botones en tierra con los guantes puestos.",
+          "En los cenotes y cavernas hay poca luz. La cámara sube el ISO y la imagen pierde nitidez. Muévete despacio y usa una linterna de vídeo si puedes.",
+          "Si haces dos o tres inmersiones al día, lleva una batería de repuesto si tu cámara la admite. Cámbiala solo con las manos y la cámara secas.",
+          "No abras ninguna tapa en un barco mojado y en movimiento. Una gota en la junta puede causar una fuga en la siguiente inmersión.",
+          "La sal se seca dentro de los botones. Después de la última inmersión, deja la cámara en agua dulce y pulsa cada botón varias veces."
+        ]},
         {"h": "Después de la inmersión", "p": [
           "Aclara la cámara con agua dulce y sécala antes de abrir ninguna tapa. Después, copia tus clips al iPhone con la app del fabricante de la cámara, en la app Fotos o en la app Archivos."]}
       ],
@@ -352,12 +386,19 @@
               "href": "https://divernet.com/scuba-gear/photo-editing-apps/"
             }
           ]
-        }
+        },
+        {"h": "Preguntas frecuentes", "qa": [
+          {"q": "¿Hay alguna opción gratis?", "a": "Aqura FX es gratis y funciona en el navegador. Las otras cinco apps tienen un uso gratuito con límites o con marca de agua. Están en la tabla de arriba."},
+          {"q": "¿Qué apps puedo comprar sin suscripción?", "a": "UnderBlue Pro se compra una sola vez, y Aqura FX es gratis. Los planes de pago de las demás apps están en la fila de precio de la tabla."},
+          {"q": "¿Hay versión para Android?", "a": "De las seis, Dive+ tiene app para Android. Aqura FX funciona en el navegador de cualquier teléfono. UnderBlue es solo para iPhone y Mac."},
+          {"q": "¿Estas apps suben mis fotos?", "a": "UnderBlue lo procesa todo en tu dispositivo. Para las demás, mira la fila «Procesado» de la tabla y la etiqueta de privacidad de cada app."}
+        ]}
       ],
       "cta": "Prueba UnderBlue con tus propias fotos de buceo.",
-      "modified": "2026-11-18"
+      "modified": "2026-12-22"
     },
     "fix-blue-green-underwater-photos": {
+      "modified": "2026-12-22",
       "published": "2026-11-18",
       "title": "Cómo arreglar las fotos submarinas azules y verdes | UnderBlue",
       "description": "Por qué las fotos submarinas salen azules o verdes y cómo arreglarlas. Qué hacer durante la inmersión, cómo editar el color después y una corrección rápida con una app.",
@@ -410,11 +451,18 @@
           "p": [
             "Algunas fotos están demasiado perdidas. Si el sujeto estaba lejos, en agua turbia, casi no queda rojo. Un editor o una app puede mejorarla, pero no hacer que parezca una foto hecha de cerca. La próxima vez, acércate más."
           ]
-        }
+        },
+        {"h": "Preguntas frecuentes", "qa": [
+          {"q": "¿Puedo corregir fotos hechas con flash o estrobo?", "a": "Sí, pero con un ajuste suave. Cerca de la luz, el sujeto ya tiene todo su color, y una corrección fuerte lo vuelve rojo o naranja. Un fondo azul está bien."},
+          {"q": "¿Sirve para fotos de piscina, lago o cenote?", "a": "Sí. Las fotos de piscina suelen necesitar poca corrección. El agua de un lago suele ser verde y turbia: puedes quitar buena parte del verde, pero el detalle perdido no vuelve. En los cenotes el problema suele ser la poca luz más que el color."},
+          {"q": "¿Mejor RAW o JPEG y HEIC?", "a": "RAW, si lo tienes. Conserva más rojo con el que trabajar. Las fotos HEIC y JPEG del iPhone también se corrigen bien si el sujeto estaba cerca. UnderBlue abre archivos RAW de cámara desde la app Archivos."},
+          {"q": "¿Corregir el color cambia mi foto original?", "a": "Depende de la app. UnderBlue guarda una copia nueva y conserva el original."}
+        ]}
       ],
       "cta": "Una foto azul no está perdida. Prueba UnderBlue con tus propias fotos de buceo."
     },
     "batch-underwater-photos-mac": {
+      "modified": "2026-12-22",
       "published": "2026-11-18",
       "app": "mac",
       "title": "Corrige el color de una inmersión entera en Mac, en un solo lote | UnderBlue",
@@ -470,12 +518,18 @@
           "p": [
             "Todo se procesa en tu Mac. Sin cuenta y sin subir nada a la nube."
           ]
-        }
+        },
+        {"h": "Preguntas frecuentes", "qa": [
+          {"q": "¿Funciona en un Mac con Intel?", "a": "No. Necesita un Mac con chip de Apple (M1 o posterior) y macOS 26 o posterior."},
+          {"q": "Compré Pro en el iPhone. ¿Se desbloquea en el Mac?", "a": "No. UnderBlue para iPhone y UnderBlue para Mac son apps distintas en la App Store, y Pro se compra en cada una."},
+          {"q": "¿Qué efecto uso para todo un viaje?", "a": "Prueba cada efecto con unos pocos archivos de cada inmersión y después procesa la carpeta. Las inmersiones a distinta profundidad pueden necesitar efectos distintos, así que puedes procesarlas en lotes separados."}
+        ]}
       ],
       "cta": "Corrige una inmersión entera en un solo lote con UnderBlue para Mac.",
       "cta_p": "UnderBlue para Mac corrige el color de fotos y vídeos submarinos en un solo lote. Arrastra una carpeta, elige un efecto y pulsa Corregir. Todo se procesa en tu Mac. Puedes probarla gratis."
     },
     "snorkeling-photo-tips": {
+      "modified": "2026-12-22",
       "published": "2026-12-14",
       "title": "Fotos de snorkel con el móvil: consejos | UnderBlue",
       "description": "Cómo hacer mejores fotos de snorkel con el móvil o una cámara de acción: protégelo, acércate, aprovecha el sol y corrige el color después.",
@@ -549,6 +603,16 @@
             "No dejes que una foto te aleje más de lo que tenías pensado."
           ]
         },
+        {"h": "Los lugares más conocidos tienen normas", "p": [
+          "Muchos sitios famosos para hacer snorkel protegen su arrecife con normas. Consúltalas antes de ir."
+        ], "ul": [
+          "Akumal (México): famosa por sus tortugas. En la bahía hay zonas protegidas donde se exige ir con guía y con chaleco salvavidas.",
+          "Cenotes: muchos piden ducharse antes de entrar y no permiten protector solar ni repelente en el agua.",
+          "Reservas marinas, como las Islas Medes: no toques ni alimentes a los peces, y sigue las indicaciones del centro de buceo.",
+          "Tortugas: obsérvalas a unos metros y nunca les cortes el paso hacia la superficie."
+        ], "p_after": [
+          "Una camiseta de licra o un traje fino tapa más piel sin protector solar. Así proteges el agua y no te quemas mientras flotas."
+        ]},
         {
           "h": "Azul y verde es normal",
           "p": [
@@ -559,6 +623,7 @@
       "cta": "Las fotos y vídeos de snorkel suelen salir azules o verdes. Con UnderBlue, unos toques bastan para recuperar el color de los peces, el coral y la arena."
     },
     "underwater-red-filter": {
+      "modified": "2026-12-22",
       "published": "2026-12-14",
       "title": "Filtro rojo submarino: cuándo usarlo | UnderBlue",
       "description": "Qué hace un filtro rojo o magenta bajo el agua, cuándo ayuda y cuándo empeora la imagen, y cómo se compara con corregir el color después de la inmersión.",
@@ -642,6 +707,14 @@
             "Muchos buceadores hacen las dos cosas: un filtro a la profundidad adecuada para empezar mejor y un pequeño retoque después."
           ]
         },
+        {"h": "¿Qué filtro para qué agua?", "p": [
+          "El color del agua decide el filtro. Estos son casos típicos. El color también cambia de un día a otro, así que míralo durante la inmersión."
+        ], "ul": [
+          "Caribe y Canarias: agua clara y azul casi siempre. Un filtro rojo va bien.",
+          "Mediterráneo: suele ser azul en verano. En primavera, con más plancton, puede verse verde.",
+          "Galicia y el Cantábrico: agua verde con frecuencia. Usa un filtro magenta.",
+          "Cenotes: agua dulce muy clara, pero oscura. El filtro quita luz que no sobra. Suele ser mejor grabar sin filtro y corregir el color después."
+        ]},
         {
           "h": "Si grabaste con filtro",
           "p": [
@@ -652,6 +725,7 @@
       "cta": "¿Sin filtro, con el filtro equivocado o con un vídeo que cambia de profundidad? UnderBlue corrige el color de tus fotos y vídeos submarinos después de la inmersión, sin equipo extra."
     },
     "underwater-video-color-correction": {
+      "modified": "2026-12-22",
       "published": "2026-12-14",
       "title": "Corregir el color de vídeos submarinos: 3 formas | UnderBlue",
       "description": "Tres formas de arreglar vídeos submarinos azules o verdes: la app Fotos del iPhone, un editor de vídeo o una app de corrección de color.",
@@ -753,7 +827,12 @@
             "Color que salta: la cámara cambió el balance de blancos durante el clip. Una corrección que siga el clip, o los fotogramas clave, lo resuelven.",
             "Clips HDR que se ven distintos tras editarlos: comprueba que tu editor o app admite vídeo HDR."
           ]
-        }
+        },
+        {"h": "Preguntas frecuentes", "qa": [
+          {"q": "¿Corrijo cada clip o la película terminada?", "a": "Corrige primero cada clip y después monta la película. Los clips de distintas profundidades necesitan ajustes distintos. Un solo ajuste sobre la película terminada no sirve para todos."},
+          {"q": "¿Corregir el color baja la calidad?", "a": "Cada exportación vuelve a codificar el vídeo. Mantén la resolución y usa un ajuste de alta calidad. UnderBlue conserva la frecuencia de fotogramas y el audio."},
+          {"q": "¿Puedo corregir clips HDR del iPhone?", "a": "Muchos editores pueden. En UnderBlue, Pro exporta vídeo 4K y HDR compatible. La prueba gratuita exporta los primeros 10 segundos, hasta 1080p SDR."}
+        ]}
       ],
       "cta": "UnderBlue corrige vídeos submarinos en tu iPhone y mantiene el color estable en todo el clip. Con UnderBlue Pro admite vídeo 4K y HDR."
     }

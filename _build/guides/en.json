@@ -12,7 +12,7 @@
   },
   "guides": {
     "underwater-photo-tips": {
-      "modified": "2026-12-09",
+      "modified": "2026-12-22",
       "title": "Underwater Photo Tips: Clearer, More Colorful Shots | UnderBlue",
       "description": "Simple tips for better underwater photos with a phone or camera. Get close, use good light, avoid backscatter, and fix the color after the dive.",
       "h1": "Underwater photo tips: clearer, more colorful shots",
@@ -44,12 +44,23 @@
           "Never touch or chase marine life."]},
         {"h": "Keep the lens clean", "p": [
           "Check the lens or the housing window for water drops, bubbles and fingerprints. Wipe it before you get in, and check it again under water."]},
+        {"h": "Pick the season and the place", "p": [
+          "Water temperature and clarity change with the place and the season. So does the color you can keep."
+        ], "ul": [
+          "Hawaii and the Caribbean: warm water all year, about 24–29 °C (75–84 °F). Calm, sunny mornings often give the clearest water.",
+          "Florida Keys: warm in summer. Winter cold fronts can stir up the water for a few days.",
+          "California kelp forests: cooler, greener water. Expect a strong green cast. Get very close, and use a light for small subjects.",
+          "Red Sea and Southeast Asia: clear blue water on many days. Good for wide reef shots."
+        ], "p_after": [
+          "After heavy rain, rivers carry silt into the sea. Near the coast the water can stay murky for a few days. Plan photo dives a little later, or further from river mouths."
+        ]},
         {"h": "Blue and green photos are normal", "p": [
           "Even with good technique, most underwater photos still look blue or green. This is normal. You can fix the color after the dive."]}
       ],
       "cta": "A blue photo is not lost. With UnderBlue, a few taps bring back the color of reefs and fish."
     },
     "underwater-video-tips": {
+      "modified": "2026-12-22",
       "title": "Underwater Video Tips: Smooth, Colorful Dive Videos | UnderBlue",
       "description": "How to film better underwater video with a phone or action camera. Move slowly, hold steady, keep clips short, stay close, and fix the color after the dive.",
       "h1": "Underwater video tips: smooth, steady and colorful",
@@ -70,6 +81,15 @@
           "Phone cameras change color and brightness on their own while you film. The color can jump when you turn toward the sun or the reef. If your camera can lock the exposure, try it."]},
         {"h": "Use lights with care", "p": [
           "A video light brings back color close to the camera. Keep it away from the lens, and aim it a little past the subject. It then lights fewer particles, so you get less backscatter."]},
+        {"h": "Vertical or horizontal?", "p": [
+          "Decide where the video will go before you dive. It changes how you hold the camera."
+        ], "ul": [
+          "Instagram Reels, TikTok and YouTube Shorts are vertical (9:16). Hold the housing upright and keep the subject in the middle.",
+          "YouTube and a TV are horizontal (16:9). Most housings, trays and handles are made for this.",
+          "Not sure? Film horizontal in 4K. You can cut a vertical clip from the middle later. You cannot get a wide clip from a vertical one.",
+          "Correct the color on the original file, then upload. Each upload is compressed again. A correction made on a compressed copy shows more noise and banding.",
+          "Keep the original. Messaging apps usually send a smaller, compressed copy."
+        ]},
         {"h": "Pick good settings", "ul": [
           "4K gives you more detail to work with.",
           "60 fps makes motion smoother and allows gentle slow motion.",
@@ -78,7 +98,7 @@
       "cta": "UnderBlue corrects the color of the whole clip and keeps it steady from frame to frame. It keeps the original frame rate, timing and sound. It can also export HDR video when the source and your iPhone support it."
     },
     "smartphone-underwater-housing": {
-      "modified": "2026-12-09",
+      "modified": "2026-12-22",
       "title": "How to Use a Smartphone Underwater Housing | UnderBlue",
       "description": "How to use a phone housing for snorkeling and diving. Why a water-resistant phone is not enough, how to check for leaks, and how to get better photos and videos.",
       "h1": "How to use a smartphone underwater housing",
@@ -109,13 +129,20 @@
           "Check for water inside during the first few minutes.",
           "If you see water, get the housing out of the water as soon as it is safe.",
           "Use the main 1× camera and turn off the flash. The flash can reflect inside the housing."]},
+        {"h": "Cold water and hot boats", "p": [
+          "Temperature causes most fog and most overheating."
+        ], "ul": [
+          "Cold water, such as California or the UK, fogs the window more easily. Close the housing indoors, in cool, dry air, and add an anti-fog insert.",
+          "On a tropical boat, a phone in a closed housing in the sun can get too hot. The iPhone may then turn off the flash or the camera until it cools down. Keep the housing in the shade or under a wet towel between dives.",
+          "A housing closed in an air-conditioned room can fog on the outside on a hot, humid deck. Let it warm up in the shade, then wipe the window."
+        ]},
         {"h": "After the dive", "p": [
           "Rinse the closed housing in fresh water. Dry it before you open it. Keep it out of direct sun."]}
       ],
       "cta": "Photos and videos from a housing still look blue or green. Open them in UnderBlue from your photo library, or share them to UnderBlue from the Photos app."
     },
     "action-camera-underwater": {
-      "modified": "2026-12-09",
+      "modified": "2026-12-22",
       "title": "Action Camera Underwater: What to Check Before You Dive | UnderBlue",
       "description": "Before you take an action camera under water, check the depth rating, seals, fog, battery and color filters. Then fix the color of your footage on iPhone.",
       "h1": "Action camera under water: what to check before you dive",
@@ -146,6 +173,12 @@
           "A magenta filter is for green water.",
           "In very shallow water, a filter can make the image too red or pink.",
           "Test your filter and color settings in shallow water first."]},
+        {"h": "Gloves, cold water and long dive days", "ul": [
+          "In cold water you may wear thick gloves. Practice the buttons with your gloves on, on land.",
+          "On a day with two or three dives, bring a spare battery if your camera takes one. Swap it only when your hands and the camera are dry.",
+          "Do not open a door on a wet, rocking boat. One drop on the seal can cause a leak on the next dive.",
+          "Salt dries into the buttons. After the last dive, soak the camera in fresh water and press each button a few times."
+        ]},
         {"h": "After the dive", "p": [
           "Rinse the camera in fresh water, and dry it before you open any door. Then copy your clips to your iPhone with the camera maker's app, into Photos or Files."]}
       ],
@@ -352,12 +385,19 @@
               "href": "https://divernet.com/scuba-gear/photo-editing-apps/"
             }
           ]
-        }
+        },
+        {"h": "Questions and answers", "qa": [
+          {"q": "Is there a free option?", "a": "Aqura FX is free and runs in a web browser. The other five apps have a free tier, with limits or a watermark. The table above lists them."},
+          {"q": "Which apps can I buy without a subscription?", "a": "UnderBlue Pro is a one-time purchase, and Aqura FX is free. The paid plans of the other apps are in the Price row above."},
+          {"q": "Is there an Android version?", "a": "Of these six, Dive+ has an Android app. Aqura FX runs in the browser on any phone. UnderBlue is for iPhone and Mac only."},
+          {"q": "Do these apps upload my photos?", "a": "UnderBlue processes everything on your device. For the others, check the Processing row above and each app's privacy label."}
+        ]}
       ],
       "cta": "Try UnderBlue on your own dive photos.",
-      "modified": "2026-11-18"
+      "modified": "2026-12-22"
     },
     "fix-blue-green-underwater-photos": {
+      "modified": "2026-12-22",
       "published": "2026-11-18",
       "title": "How to Fix Blue and Green Underwater Photos | UnderBlue",
       "description": "Why underwater photos turn blue or green, and how to fix them. What to do during the dive, how to edit the color after, and a quick fix with an app.",
@@ -410,11 +450,18 @@
           "p": [
             "Some photos are too far gone. If the subject was far away in murky water, the red is almost gone. An editor or app can improve it, but not make it look like a photo taken close up. Next time, get closer."
           ]
-        }
+        },
+        {"h": "Questions and answers", "qa": [
+          {"q": "Can I fix photos taken with a flash or strobe?", "a": "Yes, but use a gentle setting. Near the light, the subject already has full color, and a strong correction turns it red or orange. A blue background is fine."},
+          {"q": "Can I fix photos from a pool or a lake?", "a": "Yes. Pool photos usually need only a light fix. Lake water is often green and murky. You can remove much of the green, but lost detail does not come back."},
+          {"q": "Should I edit RAW or JPEG and HEIC?", "a": "RAW if you have it. It keeps more red to work with. Phone HEIC and JPEG photos also fix well when the subject was close. UnderBlue opens camera RAW files from the Files app."},
+          {"q": "Does fixing the color change my original photo?", "a": "That depends on the app. UnderBlue saves a new copy and keeps the original."}
+        ]}
       ],
       "cta": "A blue photo is not lost. Try UnderBlue on your own dive photos."
     },
     "batch-underwater-photos-mac": {
+      "modified": "2026-12-22",
       "published": "2026-11-18",
       "app": "mac",
       "title": "Fix the Color of a Whole Dive on Mac, in One Batch | UnderBlue",
@@ -470,12 +517,18 @@
           "p": [
             "Processing stays on your Mac. There is no account and no cloud upload."
           ]
-        }
+        },
+        {"h": "Questions and answers", "qa": [
+          {"q": "Does it run on an Intel Mac?", "a": "No. It needs a Mac with Apple silicon (M1 or later) and macOS 26 or later."},
+          {"q": "I bought Pro on iPhone. Is it unlocked on Mac?", "a": "No. UnderBlue for iPhone and UnderBlue for Mac are separate apps on the App Store, and Pro is bought in each."},
+          {"q": "Which look should I use for a whole trip?", "a": "Try each look on a few files from each dive, then run the folder. Dives at different depths may need different looks, so you can run them as separate batches."}
+        ]}
       ],
       "cta": "Fix a whole dive in one batch with UnderBlue for Mac.",
       "cta_p": "UnderBlue for Mac corrects the color of underwater photos and videos in one batch. Drag in a folder, pick a look and press Correct. Processing stays on your Mac. You can try it for free."
     },
     "snorkeling-photo-tips": {
+      "modified": "2026-12-22",
       "published": "2026-12-14",
       "title": "Snorkeling Photo Tips: Better Shots with a Phone | UnderBlue",
       "description": "How to take better snorkeling photos with a phone or action camera: protect the phone, get close, use the sun, try over-under shots and fix the color after.",
@@ -549,6 +602,16 @@
             "Do not let a photo pull you further out than you planned."
           ]
         },
+        {"h": "Popular snorkel spots have rules", "p": [
+          "Many well-known snorkel spots protect their reefs. Check the local rules before you go."
+        ], "ul": [
+          "Hanauma Bay, Hawaii: a nature preserve. Visitors need a reservation and watch a short reef video before they go in.",
+          "Florida Keys: much of the reef is in a national marine sanctuary. Tie boats to mooring buoys, and do not stand on coral.",
+          "Great Barrier Reef: most snorkeling is from day boats. In the warmer months, stinger suits are common.",
+          "Sea turtles anywhere: stay a few meters away, and never block their way to the surface."
+        ], "p_after": [
+          "Hawaii bans sunscreens with oxybenzone and octinoxate. A rash guard or skin suit covers more skin with no sunscreen at all."
+        ]},
         {
           "h": "Expect blue and green, then fix it",
           "p": [
@@ -559,6 +622,7 @@
       "cta": "Snorkeling photos and videos often come out blue or green. UnderBlue brings back the color of fish, coral and sand in a few taps."
     },
     "underwater-red-filter": {
+      "modified": "2026-12-22",
       "published": "2026-12-14",
       "title": "Red Filter for Underwater Photos: When to Use It | UnderBlue",
       "description": "What a red or magenta filter does under water, when it helps and when it hurts, and how it compares with fixing the color after the dive.",
@@ -642,6 +706,14 @@
             "Many divers do both: a filter at the right depth for a better starting point, and a light touch-up afterwards."
           ]
         },
+        {"h": "Which filter for which water", "p": [
+          "The color of the water decides the filter. These are typical cases. Water color also changes from day to day, so look at it on the dive."
+        ], "ul": [
+          "Caribbean, Hawaii, Red Sea: usually clear and blue. A red filter fits.",
+          "California, the Pacific Northwest, the UK and the North Sea: usually green. Use a magenta filter.",
+          "Lakes and quarries: fresh water is often green. Use magenta. Very clear springs can look blue-green, so test both.",
+          "Pools: shallow and bright. Most of the time you need no filter."
+        ]},
         {
           "h": "If you shot with a filter",
           "p": [
@@ -652,6 +724,7 @@
       "cta": "No filter, wrong filter or a clip that changes depth? UnderBlue fixes the color of underwater photos and videos after the dive, with no extra gear."
     },
     "underwater-video-color-correction": {
+      "modified": "2026-12-22",
       "published": "2026-12-14",
       "title": "Underwater Video Color Correction: 3 Ways | UnderBlue",
       "description": "Three ways to fix blue or green underwater video: the iPhone Photos app, a desktop video editor or a color correction app. Steps, tips and common problems.",
@@ -753,7 +826,12 @@
             "Color that jumps: the camera changed white balance during the clip. A correction that follows the clip, or keyframes, fixes this.",
             "HDR clips that look different after editing: check that your editor or app supports HDR video."
           ]
-        }
+        },
+        {"h": "Questions and answers", "qa": [
+          {"q": "Should I correct each clip, or the finished film?", "a": "Correct each clip first, then edit the film. Clips from different depths need different settings. One setting on the finished film cannot fit them all."},
+          {"q": "Does color correction lower the quality?", "a": "Every export encodes the video again. Keep the resolution and use a high quality setting. UnderBlue keeps the frame rate and the audio."},
+          {"q": "Can I correct HDR clips from an iPhone?", "a": "Many editors can. In UnderBlue, Pro exports supported 4K and HDR video. The free trial exports the first 10 seconds at up to 1080p SDR."}
+        ]}
       ],
       "cta": "UnderBlue corrects underwater video on your iPhone and keeps the color steady through the whole clip. It supports 4K and HDR video with UnderBlue Pro."
     }

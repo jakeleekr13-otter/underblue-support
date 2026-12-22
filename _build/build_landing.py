@@ -553,6 +553,9 @@ def guide_page(loc, slug, guides):
             assert all(len(r) == len(t["head"]) for r in t["rows"]), f'{sec["h"]}: row width'
             out.append(f'    <div class="table-wrap"><table>\n      <thead><tr>{head}</tr></thead>\n'
                        f'      <tbody>\n{rows}\n      </tbody>\n    </table></div>')
+        # qa: [{"q": ..., "a": ...}, ...], a question and answer list.
+        for qa in sec.get("qa", []):
+            out += [f'    <h3>{e(qa["q"])}</h3>', f'    <p>{e(qa["a"])}</p>']
         out += [f"    <p>{e(t)}</p>" for t in sec.get("p_after", [])]
         if sec.get("src"):
             srcs = sec["src"] if isinstance(sec["src"], list) else [sec["src"]]
