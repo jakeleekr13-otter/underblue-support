@@ -633,6 +633,11 @@ def guide_page(loc, slug, guides):
     {cta_badge}
     <img class="cta-img" src="{up}assets/hero.jpg" width="1600" height="960" loading="lazy" alt="{e(ui["hero_alt"])}">
   </section>
+
+  <section class="card sister">
+    <h2>{e(UI[key]["sister_h"])}</h2>
+    <p><a href="{store_link(SISTER_APP, f"bubbly-{key}-{slug}")}">Bubbly Dive Logbook</a> — {e(UI[key]["sister_p"])}</p>
+  </section>
   </article>
 
   <nav class="more" aria-label="{e(ui["more"])}">

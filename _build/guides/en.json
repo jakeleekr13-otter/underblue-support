@@ -390,7 +390,8 @@
           {"q": "Is there a free option?", "a": "Aqura FX is free and runs in a web browser. The other five apps have a free tier, with limits or a watermark. The table above lists them."},
           {"q": "Which apps can I buy without a subscription?", "a": "UnderBlue Pro is a one-time purchase, and Aqura FX is free. The paid plans of the other apps are in the Price row above."},
           {"q": "Is there an Android version?", "a": "Of these six, Dive+ has an Android app. Aqura FX runs in the browser on any phone. UnderBlue is for iPhone and Mac only."},
-          {"q": "Do these apps upload my photos?", "a": "UnderBlue processes everything on your device. For the others, check the Processing row above and each app's privacy label."}
+          {"q": "Do these apps upload my photos?", "a": "UnderBlue processes everything on your device. For the others, check the Processing row above and each app's privacy label."},
+          {"q": "I also want a dive log. What can I use?", "a": "Dive+ has a dive log built in. Our other app, Bubbly Dive Logbook, is a dive log for scuba divers and freedivers. You pin each site on a map, draw the dive profile and place marine life stickers on it. It can import dives from Apple Health and FIT or UDDF files from a dive computer (beta). Bubbly does not correct color, so it goes well with UnderBlue."}
         ]}
       ],
       "cta": "Try UnderBlue on your own dive photos.",
