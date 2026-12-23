@@ -12,8 +12,8 @@
   },
   "guides": {
     "underwater-photo-tips": {
-      "modified": "2026-12-22",
-      "title": "Consejos de fotografía submarina: fotos más nítidas y con más color | UnderBlue",
+      "modified": "2026-12-24",
+      "title": "Fotografía submarina: consejos para fotos nítidas y con color | UnderBlue",
       "description": "Consejos sencillos para hacer mejores fotos submarinas con el móvil o una cámara. Acércate, aprovecha la luz, evita las partículas en suspensión y corrige el color después de la inmersión.",
       "h1": "Consejos de fotografía submarina: fotos más nítidas y con más color",
       "intro": [
@@ -26,6 +26,12 @@
           "Nada hacia el sujeto en lugar de usar el zoom. Un sujeto a un brazo de distancia conserva mucho más color que uno a varios metros."]},
         {"h": "No uses el zoom digital", "p": [
           "El zoom digital solo recorta la imagen. Toda el agua que hay delante del sujeto sigue ahí. En el móvil, la cámara principal (1×) suele dar la imagen más limpia."]},
+        {"h": "Prueba la macro con los animales pequeños", "p": [
+          "Los animales pequeños, como los nudibranquios y las gambas, son un buen tema para la fotografía macro submarina. Estás muy cerca, así que hay poca agua que quite color."], "ul": [
+          "Comprueba que tu cámara enfoca a esa distancia a través de la ventana de la carcasa.",
+          "Primero estabiliza la flotabilidad. No toques el arrecife con las manos ni las aletas.",
+          "Ilumina el sujeto desde un lado para que se vean menos las partículas.",
+          "Enfoca los ojos y haz varias fotos."]},
         {"h": "Haz fotos con buena luz", "ul": [
           "El agua poco profunda en un día soleado da más color.",
           "Mantén el sol a tu espalda o a un lado.",

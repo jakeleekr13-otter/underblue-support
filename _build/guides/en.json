@@ -12,7 +12,7 @@
   },
   "guides": {
     "underwater-photo-tips": {
-      "modified": "2026-12-22",
+      "modified": "2026-12-24",
       "title": "Underwater Photo Tips: Clearer, More Colorful Shots | UnderBlue",
       "description": "Simple tips for better underwater photos with a phone or camera. Get close, use good light, avoid backscatter, and fix the color after the dive.",
       "h1": "Underwater photo tips: clearer, more colorful shots",
@@ -26,6 +26,12 @@
           "Swim closer instead of zooming in. A subject at arm's length keeps much more color than one a few meters away."]},
         {"h": "Do not use digital zoom", "p": [
           "Digital zoom only crops the image. All the water in front of the subject stays. On a phone, the main 1× camera usually gives the cleanest image."]},
+        {"h": "Try macro for small subjects", "p": [
+          "Small animals such as nudibranchs and shrimp are a good subject. You are very close, so there is little water to take away color."], "ul": [
+          "Check that your camera can focus that close through the housing window.",
+          "Steady your buoyancy first. Keep hands and fins off the reef.",
+          "Light the subject from the side, so particles in the water show less.",
+          "Focus on the eyes, and take several shots."]},
         {"h": "Shoot in good light", "ul": [
           "Shallow water on a sunny day gives the most color.",
           "Keep the sun behind you or to the side.",
