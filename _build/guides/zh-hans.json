@@ -396,6 +396,184 @@
       "cta": "用你自己的潜水照片试试 UnderBlue。",
       "modified": "2026-12-22"
     },
+    "lightroom-vs-underwater-color-correction-apps": {
+      "published": "2026-12-23",
+      "title": "Lightroom 还是水下调色 App？怎么选 | UnderBlue",
+      "description": "潜水照片发蓝，用 Lightroom 修还是用水下调色 App？按 Adobe 官方页面和 App Store 信息，对比价格、步骤、视频和局限。",
+      "h1": "Lightroom 与水下调色 App 对比",
+      "intro": [
+        "发蓝的水下照片，用 Lightroom 能修，用专门的水下调色 App 也能修。但两种方式的做法完全不同。",
+        "本页对比这两种方式。UnderBlue 是我们的 App。关于 Lightroom 的信息来自 Adobe 官方帮助页面。"
+      ],
+      "sections": [
+        {
+          "h": "一览",
+          "table": {
+            "head": [
+              "",
+              "Lightroom",
+              "水下调色 App（UnderBlue）"
+            ],
+            "rows": [
+              [
+                "用途",
+                "各类照片，可完全手动精细编辑",
+                "只用于水下照片和视频"
+              ],
+              [
+                "调色方式",
+                "多个步骤：白平衡、混色器、蒙版、去朦胧",
+                "选择效果，与原图对比，然后保存"
+              ],
+              [
+                "每张照片所需时间",
+                "几分钟，视照片和熟练程度而定",
+                "几秒"
+              ],
+              [
+                "设备",
+                "iPhone、iPad、Android、Mac、Windows、网页",
+                "iPhone；Mac（独立 App）"
+              ],
+              [
+                "价格（美国）",
+                "移动版免费，可用大部分编辑工具。Lightroom 套餐：每月 $11.99（年度方案）或每年 $119.88",
+                "免费，有限制。Pro 一次性购买：iPhone $14.99，Mac $19.99"
+              ],
+              [
+                "付费功能",
+                "蒙版、批量编辑、RAW 编辑、修复画笔、云同步",
+                "Pro 去除水印，解锁无限照片、完整视频和 4K"
+              ],
+              [
+                "RAW 文件",
+                "支持（移动版需付费套餐）",
+                "支持（从“文件”App 导入）"
+              ],
+              [
+                "视频",
+                "仅预设和部分调整",
+                "完整调色，逐帧色彩稳定"
+              ],
+              [
+                "处理位置",
+                "在设备上，付费套餐有云同步",
+                "在设备上，无需账号，不上传"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Lightroom 擅长什么",
+          "ul": [
+            "完全掌控：整张照片或局部，每个滑块都由你决定。",
+            "蒙版：用 AI 选择主体或背景，分别编辑。",
+            "清理：用修复工具去掉水中悬浮物造成的白点（后向散射）。",
+            "RAW 编辑：RAW 文件保留了最多可用于调整的色彩信息。",
+            "一个图库管理所有照片，不只是潜水照片。"
+          ]
+        },
+        {
+          "h": "Lightroom 处理水下照片的难点",
+          "ul": [
+            "每张照片都要单独修。颜色随深度、距离和光线变化，一个设置很难适用于整次潜水。",
+            "白平衡滑块有上限。有潜水员反映，色调滑块已拉到最大，照片仍然发绿。",
+            "步骤多：白平衡、颜色、对比度和去朦胧，再加局部蒙版，一张照片可能要几分钟。",
+            "视频能做的较少。在移动版中给视频应用预设时，只会应用与视频兼容的调整。",
+            "蒙版、批量编辑、RAW 编辑等对潜水照片很重要的功能，在移动版中需要付费套餐。"
+          ],
+          "src": [
+            {
+              "label": "Lightroom 移动版常见问题（Adobe，英文）",
+              "href": "https://helpx.adobe.com/lightroom/mobile/get-started/adobe-lightroom-on-mobile-faq.html"
+            },
+            {
+              "label": "Adobe 社区",
+              "href": "https://community.adobe.com/questions-675/lightroom-white-balance-tint-adjust-limitation-underwater-photo-986663"
+            }
+          ]
+        },
+        {
+          "h": "水下调色 App 有什么不同",
+          "p": [
+            "水下调色 App 只为一件事而做。它知道水会先吸收红光和黄光，并一步把这些颜色找回来。",
+            "UnderBlue 会估算画面的深度，对近处和远处分别校正。选择自然潜水、热带或深潜等效果，与原图对比即可。你可以调整强度，在“LUT”调节板上移动一个点，从冷色调到暖色，或用“自定义”自己调整。视频保留原有帧率和声音，色彩稳定。在 Mac 上可以一次批量校正整次潜水的照片和视频。"
+          ]
+        },
+        {
+          "h": "如果用 Lightroom：基本步骤",
+          "p": [
+            "Adobe 的水下照片教程按这个顺序进行："
+          ],
+          "ul": [
+            "白平衡：用吸管点击原本应为中性色的地方，或把色温调暖、色调往洋红方向移。",
+            "混色器：微调仍然偏色的颜色。",
+            "亮：调整曝光、白色色阶和黑色色阶。",
+            "蒙版：选择主体和背景，分别编辑。",
+            "效果：给主体增加纹理、清晰度和去朦胧，减少浑浊感。",
+            "移除：用修复工具去掉漂浮的颗粒。"
+          ],
+          "src": {
+            "label": "编辑水下照片（Adobe，英文）",
+            "href": "https://www.adobe.com/learn/lightroom-cc/web/underwater-photo-editing"
+          }
+        },
+        {
+          "h": "两者一起用",
+          "p": [
+            "很多潜水员不必二选一。先用水下调色 App 在几分钟内校正整次潜水的颜色，再把最好的两三张放进 Lightroom 裁剪、做蒙版和清理。",
+            "大的色彩校正只在一个地方做。多次叠加很强的调整会降低画质。"
+          ]
+        },
+        {
+          "h": "该选哪一个？",
+          "ul": [
+            "想在 iPhone 上快速得到自然色彩，不想学编辑软件：UnderBlue 这样的水下调色 App",
+            "不只修照片，也修视频：水下调色 App。Lightroom 的视频功能有限。",
+            "已经订阅 Lightroom，喜欢一张张手动编辑：Lightroom",
+            "在 Windows 或 Android 上编辑：Lightroom。UnderBlue 仅支持 iPhone 和 Mac。",
+            "每次旅行拍几百张照片：先用 Mac 版 UnderBlue 批量校正，再把最好的照片放进 Lightroom"
+          ]
+        },
+        {
+          "h": "关于本对比",
+          "p": [
+            "Lightroom 的信息来自 2026 年 12 月 23 日查阅的 Adobe 帮助页面和教程。价格为 2025 年 1 月 15 日起美国 Lightroom 套餐（1TB）的价格，各国价格不同。UnderBlue 的信息来自其 App Store 页面。App 会更新，请到各自网站查看最新信息。",
+            "Adobe 和 Lightroom 是 Adobe 的商标。UnderBlue 与 Adobe 无关。"
+          ],
+          "src": {
+            "label": "Lightroom 套餐（1TB）价格（Adobe，英文）",
+            "href": "https://helpx.adobe.com/lightroom/desktop/kb/lightroom-1tb-plan-faq.html"
+          }
+        },
+        {
+          "h": "常见问题",
+          "qa": [
+            {
+              "q": "Lightroom 能修水下照片吗？",
+              "a": "能。使用白平衡、混色器、蒙版和去朦胧。它可以精细控制，但每张照片都要多个步骤，非常蓝或非常绿的照片可能会碰到白平衡滑块的上限。"
+            },
+            {
+              "q": "Lightroom 免费吗？",
+              "a": "Lightroom 移动版免费，可使用大部分编辑工具。蒙版、批量编辑、RAW 编辑、修复画笔和云同步需要付费套餐。"
+            },
+            {
+              "q": "有适合水下照片的 Lightroom 预设吗？",
+              "a": "可以自己制作或购买预设，但颜色随深度和距离变化，一个预设很少能适用于整次潜水。水下调色 App 会针对每张照片调整。"
+            },
+            {
+              "q": "UnderBlue 和 Lightroom 可以一起用吗？",
+              "a": "可以。先在 UnderBlue 中校正颜色并保存，再在 Lightroom 中打开，进行裁剪、蒙版或清理。"
+            },
+            {
+              "q": "UnderBlue 能打开 RAW 文件吗？",
+              "a": "能。除了“照片”App 中的照片，UnderBlue 也能从“文件”App 导入相机 RAW 文件。"
+            }
+          ]
+        }
+      ],
+      "cta": "用你自己的潜水照片试试 UnderBlue，再和你在 Lightroom 中修的照片比一比。"
+    },
     "fix-blue-green-underwater-photos": {
       "modified": "2026-12-22",
       "published": "2026-11-18",

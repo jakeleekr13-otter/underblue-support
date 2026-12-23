@@ -414,6 +414,184 @@
       "cta": "Try UnderBlue on your own dive photos.",
       "modified": "2026-12-22"
     },
+    "lightroom-vs-underwater-color-correction-apps": {
+      "published": "2026-12-23",
+      "title": "Lightroom vs Underwater Color Correction Apps: Which to Use | UnderBlue",
+      "description": "Lightroom or a one-tap underwater app for blue dive photos? Price, steps, video and limits compared, from Adobe's own pages and the App Store.",
+      "h1": "Lightroom vs underwater color correction apps",
+      "intro": [
+        "Lightroom can fix a blue underwater photo, and so can an app made only for underwater color. They work in very different ways.",
+        "This page compares the two approaches. UnderBlue is our app. Facts about Lightroom come from Adobe's own help pages."
+      ],
+      "sections": [
+        {
+          "h": "At a glance",
+          "table": {
+            "head": [
+              "",
+              "Lightroom",
+              "Underwater app (UnderBlue)"
+            ],
+            "rows": [
+              [
+                "Made for",
+                "All kinds of photos, with full manual control",
+                "Underwater photos and videos only"
+              ],
+              [
+                "How you fix color",
+                "Several steps: white balance, color mixer, masks, dehaze",
+                "Pick a look, compare with the original, save"
+              ],
+              [
+                "Time per photo",
+                "Minutes, depending on the photo and your skill",
+                "Seconds"
+              ],
+              [
+                "Devices",
+                "iPhone, iPad, Android, Mac, Windows, web",
+                "iPhone; Mac (separate app)"
+              ],
+              [
+                "Price (US)",
+                "Free mobile app with most editing tools. Lightroom plan: $11.99 a month (annual plan) or $119.88 a year",
+                "Free with limits. Pro, one-time: $14.99 on iPhone, $19.99 on Mac"
+              ],
+              [
+                "Paid features",
+                "Masking, batch editing, raw editing, healing brush, cloud sync",
+                "Pro removes the watermark and unlocks unlimited photos, full-length and 4K video"
+              ],
+              [
+                "RAW files",
+                "Yes, with a paid plan on mobile",
+                "Yes, import from the Files app"
+              ],
+              [
+                "Video",
+                "Presets and some adjustments",
+                "Full color correction that stays stable from frame to frame"
+              ],
+              [
+                "Where it runs",
+                "On your device, with cloud sync on a paid plan",
+                "On your device, no account, no upload"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "What Lightroom does well",
+          "ul": [
+            "Full control: you decide every slider, for the whole photo or only one part of it.",
+            "Masks: select the subject or the background with AI and edit each one on its own.",
+            "Cleanup: the healing tool removes backscatter, the white specks from particles in the water.",
+            "RAW editing: RAW files keep the most color to work with.",
+            "One library for all your photos, not only dive photos."
+          ]
+        },
+        {
+          "h": "Where Lightroom gets hard under water",
+          "ul": [
+            "Every photo needs its own fix. The color changes with depth, distance and light, so one setting rarely fits a whole dive.",
+            "The white balance sliders have limits. Some divers report that the tint slider is already at its maximum and the photo still looks green.",
+            "It takes several steps: white balance, then color, then contrast and dehaze, then local masks. A good edit can take minutes per photo.",
+            "Video gets less. On mobile, presets on a video clip apply only the controls that work with video.",
+            "Key tools for dive photos, such as masking, batch editing and raw editing, need a paid plan on mobile."
+          ],
+          "src": [
+            {
+              "label": "Adobe Lightroom on mobile FAQ",
+              "href": "https://helpx.adobe.com/lightroom/mobile/get-started/adobe-lightroom-on-mobile-faq.html"
+            },
+            {
+              "label": "Adobe Community",
+              "href": "https://community.adobe.com/questions-675/lightroom-white-balance-tint-adjust-limitation-underwater-photo-986663"
+            }
+          ]
+        },
+        {
+          "h": "What an underwater app does differently",
+          "p": [
+            "An underwater color correction app is built for one job. It knows the water removed red and yellow light, and it puts that color back in one step.",
+            "UnderBlue estimates depth in the scene and corrects near and far parts differently. You pick a look, such as Natural Dive, Tropical or Deep Dive, and compare it with the original. You can set the strength, move one dot on the LUT pad from cool to warm, or use Custom sliders. Videos keep their frame rate and audio, and the color stays stable from frame to frame. On a Mac, you can correct a whole dive in one batch."
+          ]
+        },
+        {
+          "h": "If you use Lightroom: the basic steps",
+          "p": [
+            "Adobe's own underwater tutorial works in this order:"
+          ],
+          "ul": [
+            "White balance: use the eyedropper on something that should be neutral, or warm the temperature and move the tint toward magenta.",
+            "Color mixer: fine-tune the colors that are still off.",
+            "Light: set exposure, whites and blacks.",
+            "Masks: select the subject and the background and edit them separately.",
+            "Effects: add texture, clarity and dehaze to the subject to cut the murky look.",
+            "Remove: heal the floating particles."
+          ],
+          "src": {
+            "label": "Edit underwater photos (Adobe)",
+            "href": "https://www.adobe.com/learn/lightroom-cc/web/underwater-photo-editing"
+          }
+        },
+        {
+          "h": "Use both",
+          "p": [
+            "Many divers do not have to choose. Fix the color of the whole dive in an underwater app in a few minutes. Then open your two or three best shots in Lightroom for cropping, masks and cleanup.",
+            "Do the big color fix in one place only. Very strong edits stacked on top of each other lower the quality."
+          ]
+        },
+        {
+          "h": "Which one should you choose?",
+          "ul": [
+            "You want natural color fast, on your iPhone, without learning an editor: an underwater app such as UnderBlue.",
+            "You fix video as well as photos: an underwater app. Lightroom's video tools are limited.",
+            "You already pay for Lightroom and enjoy editing every photo by hand: Lightroom.",
+            "You edit on Windows or Android: Lightroom. UnderBlue is for iPhone and Mac only.",
+            "You shoot hundreds of photos per trip: UnderBlue for Mac in one batch, then Lightroom for the best ones."
+          ]
+        },
+        {
+          "h": "About this comparison",
+          "p": [
+            "Lightroom facts come from Adobe's help pages and tutorial, read on 23 December 2026. The US price is the Lightroom plan (1TB) price since 15 January 2025; prices vary by country. UnderBlue facts come from its App Store page. Apps change, so check the latest on each site.",
+            "Adobe and Lightroom are trademarks of Adobe. UnderBlue is not affiliated with Adobe."
+          ],
+          "src": {
+            "label": "Lightroom plan (1TB) pricing (Adobe)",
+            "href": "https://helpx.adobe.com/lightroom/desktop/kb/lightroom-1tb-plan-faq.html"
+          }
+        },
+        {
+          "h": "Questions and answers",
+          "qa": [
+            {
+              "q": "Can Lightroom fix underwater photos?",
+              "a": "Yes. Use white balance, the color mixer, masks and dehaze. It gives full control but takes several steps for each photo, and very blue or green photos can reach the limit of the white balance sliders."
+            },
+            {
+              "q": "Is Lightroom free?",
+              "a": "The Lightroom mobile app is free with most editing tools. Masking, batch editing, raw editing, the healing brush and cloud sync need a paid plan."
+            },
+            {
+              "q": "Is there a Lightroom preset for underwater photos?",
+              "a": "You can make or buy presets, but one preset rarely fits a whole dive, because color changes with depth and distance. An underwater app adjusts to each photo."
+            },
+            {
+              "q": "Can I use UnderBlue and Lightroom together?",
+              "a": "Yes. Fix the color in UnderBlue, save the photo, then open it in Lightroom for cropping, masks or cleanup."
+            },
+            {
+              "q": "Does UnderBlue open RAW files?",
+              "a": "Yes. UnderBlue imports camera RAW files from the Files app, as well as photos from the Photos app."
+            }
+          ]
+        }
+      ],
+      "cta": "Try UnderBlue on your own dive photos, then compare it with your Lightroom edit."
+    },
     "fix-blue-green-underwater-photos": {
       "modified": "2026-12-22",
       "published": "2026-11-18",

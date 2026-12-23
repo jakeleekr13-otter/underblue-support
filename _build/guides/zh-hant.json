@@ -397,6 +397,184 @@
       "cta": "用你自己的潛水照片試試 UnderBlue。",
       "modified": "2026-12-22"
     },
+    "lightroom-vs-underwater-color-correction-apps": {
+      "published": "2026-12-23",
+      "title": "Lightroom 還是水下調色 App？怎麼選 | UnderBlue",
+      "description": "潛水照片發藍，用 Lightroom 修還是用水下調色 App？依 Adobe 官方頁面和 App Store 資訊，比較價格、步驟、影片和限制。",
+      "h1": "Lightroom 與水下調色 App 比較",
+      "intro": [
+        "發藍的水下照片，用 Lightroom 能修，用專門的水下調色 App 也能修。但兩種方式的做法完全不同。",
+        "本頁比較這兩種方式。UnderBlue 是我們的 App。關於 Lightroom 的資訊來自 Adobe 官方幫助頁面。"
+      ],
+      "sections": [
+        {
+          "h": "一覽",
+          "table": {
+            "head": [
+              "",
+              "Lightroom",
+              "水下調色 App（UnderBlue）"
+            ],
+            "rows": [
+              [
+                "用途",
+                "各類照片，可完全手動精細編輯",
+                "只用於水下照片和影片"
+              ],
+              [
+                "調色方式",
+                "多個步驟：白平衡、混色器、遮色片、去朦朧",
+                "選擇效果，與原圖比較，然後儲存"
+              ],
+              [
+                "每張照片所需時間",
+                "幾分鐘，視照片和熟練程度而定",
+                "幾秒"
+              ],
+              [
+                "裝置",
+                "iPhone、iPad、Android、Mac、Windows、網頁",
+                "iPhone；Mac（獨立 App）"
+              ],
+              [
+                "價格（美國）",
+                "行動版免費，可用大部分編輯工具。Lightroom 方案：每月 $11.99（年度方案）或每年 $119.88",
+                "免費，有限制。Pro 一次性購買：iPhone $14.99，Mac $19.99"
+              ],
+              [
+                "付費功能",
+                "遮色片、批次編輯、RAW 編輯、修復畫筆、雲同步",
+                "Pro 去除水印，解鎖無限照片、完整影片和 4K"
+              ],
+              [
+                "RAW 檔案",
+                "支援（行動版需付費方案）",
+                "支援（從「檔案」App 匯入）"
+              ],
+              [
+                "影片",
+                "僅預設和部分調整",
+                "完整調色，逐幀色彩穩定"
+              ],
+              [
+                "處理位置",
+                "在裝置上，付費方案有云同步",
+                "在裝置上，無需賬號，不上傳"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Lightroom 擅長什麼",
+          "ul": [
+            "完全掌控：整張照片或區域性，每個滑塊都由你決定。",
+            "遮色片：用 AI 選擇主體或背景，分別編輯。",
+            "清理：用修復工具去掉水中懸浮物造成的白點（後向散射）。",
+            "RAW 編輯：RAW 檔案保留了最多可用於調整的色彩資訊。",
+            "一個相簿管理所有照片，不只是潛水照片。"
+          ]
+        },
+        {
+          "h": "Lightroom 處理水下照片的難點",
+          "ul": [
+            "每張照片都要單獨修。顏色隨深度、距離和光線變化，一個設定很難適用於整次潛水。",
+            "白平衡滑塊有上限。有潛水員反映，色調滑塊已拉到最大，照片仍然發綠。",
+            "步驟多：白平衡、顏色、對比度和去朦朧，再加區域性遮色片，一張照片可能要幾分鐘。",
+            "影片能做的較少。在行動版中給影片應用預設時，只會應用與影片相容的調整。",
+            "遮色片、批次編輯、RAW 編輯等對潛水照片很重要的功能，在行動版中需要付費方案。"
+          ],
+          "src": [
+            {
+              "label": "Lightroom 行動版常見問題（Adobe，英文）",
+              "href": "https://helpx.adobe.com/lightroom/mobile/get-started/adobe-lightroom-on-mobile-faq.html"
+            },
+            {
+              "label": "Adobe 社群",
+              "href": "https://community.adobe.com/questions-675/lightroom-white-balance-tint-adjust-limitation-underwater-photo-986663"
+            }
+          ]
+        },
+        {
+          "h": "水下調色 App 有什麼不同",
+          "p": [
+            "水下調色 App 只為一件事而做。它知道水會先吸收紅光和黃光，並一步把這些顏色找回來。",
+            "UnderBlue 會估算畫面的深度，對近處和遠處分別校正。選擇自然潛水、熱帶或深潛等效果，與原圖比較即可。你可以調整強度，在「LUT」調整板上移動一個點，從冷色調到暖色，或用「自訂」自己調整。影片保留原有影格率和聲音，色彩穩定。在 Mac 上可以一次批次校正整次潛水的照片和影片。"
+          ]
+        },
+        {
+          "h": "如果用 Lightroom：基本步驟",
+          "p": [
+            "Adobe 的水下照片教程按這個順序進行："
+          ],
+          "ul": [
+            "白平衡：用滴管點選原本應為中性色的地方，或把色溫調暖、色調往洋紅方向移。",
+            "混色器：微調仍然偏色的顏色。",
+            "光線：調整曝光、白色色階和黑色色階。",
+            "遮色片：選擇主體和背景，分別編輯。",
+            "效果：給主體增加紋理、清晰度和去朦朧，減少渾濁感。",
+            "移除：用修復工具去掉漂浮的顆粒。"
+          ],
+          "src": {
+            "label": "編輯水下照片（Adobe，英文）",
+            "href": "https://www.adobe.com/learn/lightroom-cc/web/underwater-photo-editing"
+          }
+        },
+        {
+          "h": "兩者一起用",
+          "p": [
+            "很多潛水員不必二選一。先用水下調色 App 在幾分鐘內校正整次潛水的顏色，再把最好的兩三張放進 Lightroom 裁切、做遮色片和清理。",
+            "大的色彩校正只在一個地方做。多次疊加很強的調整會降低畫質。"
+          ]
+        },
+        {
+          "h": "該選哪一個？",
+          "ul": [
+            "想在 iPhone 上快速得到自然色彩，不想學編輯軟體：UnderBlue 這樣的水下調色 App",
+            "不只修照片，也修影片：水下調色 App。Lightroom 的影片功能有限。",
+            "已經訂閱 Lightroom，喜歡一張張手動編輯：Lightroom",
+            "在 Windows 或 Android 上編輯：Lightroom。UnderBlue 僅支援 iPhone 和 Mac。",
+            "每次旅行拍幾百張照片：先用 Mac 版 UnderBlue 批次校正，再把最好的照片放進 Lightroom"
+          ]
+        },
+        {
+          "h": "關於本比較",
+          "p": [
+            "Lightroom 的資訊來自 2026 年 12 月 23 日查閱的 Adobe 幫助頁面和教程。價格為 2025 年 1 月 15 日起美國 Lightroom 方案（1TB）的價格，各國價格不同。UnderBlue 的資訊來自其 App Store 頁面。App 會更新，請到各自網站檢視最新資訊。",
+            "Adobe 和 Lightroom 是 Adobe 的商標。UnderBlue 與 Adobe 無關。"
+          ],
+          "src": {
+            "label": "Lightroom 方案（1TB）價格（Adobe，英文）",
+            "href": "https://helpx.adobe.com/lightroom/desktop/kb/lightroom-1tb-plan-faq.html"
+          }
+        },
+        {
+          "h": "常見問題",
+          "qa": [
+            {
+              "q": "Lightroom 能修水下照片嗎？",
+              "a": "能。使用白平衡、混色器、遮色片和去朦朧。它可以精細控制，但每張照片都要多個步驟，非常藍或非常綠的照片可能會碰到白平衡滑塊的上限。"
+            },
+            {
+              "q": "Lightroom 免費嗎？",
+              "a": "Lightroom 行動版免費，可使用大部分編輯工具。遮色片、批次編輯、RAW 編輯、修復畫筆和雲同步需要付費方案。"
+            },
+            {
+              "q": "有適合水下照片的 Lightroom 預設嗎？",
+              "a": "可以自己製作或購買預設，但顏色隨深度和距離變化，一個預設很少能適用於整次潛水。水下調色 App 會針對每張照片調整。"
+            },
+            {
+              "q": "UnderBlue 和 Lightroom 可以一起用嗎？",
+              "a": "可以。先在 UnderBlue 中校正顏色並儲存，再在 Lightroom 中開啟，進行裁切、遮色片或清理。"
+            },
+            {
+              "q": "UnderBlue 能開啟 RAW 檔案嗎？",
+              "a": "能。除了「照片」App 中的照片，UnderBlue 也能從「檔案」App 匯入相機 RAW 檔案。"
+            }
+          ]
+        }
+      ],
+      "cta": "用你自己的潛水照片試試 UnderBlue，再和你在 Lightroom 中修的照片比一比。"
+    },
     "fix-blue-green-underwater-photos": {
       "modified": "2026-12-22",
       "published": "2026-11-18",

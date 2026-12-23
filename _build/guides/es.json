@@ -398,6 +398,184 @@
       "cta": "Prueba UnderBlue con tus propias fotos de buceo.",
       "modified": "2026-12-22"
     },
+    "lightroom-vs-underwater-color-correction-apps": {
+      "published": "2026-12-23",
+      "title": "Lightroom o app de color submarino: cuál usar | UnderBlue",
+      "description": "¿Lightroom o una app de un toque para fotos de buceo azules? Precio, pasos, vídeo y límites comparados, con datos de Adobe y del App Store.",
+      "h1": "Lightroom frente a las apps para corregir el color bajo el agua",
+      "intro": [
+        "Lightroom puede arreglar una foto submarina azul, y una app hecha solo para el color bajo el agua también. Pero funcionan de forma muy distinta.",
+        "Esta página compara los dos métodos. UnderBlue es nuestra app. Los datos de Lightroom vienen de las páginas de ayuda de Adobe."
+      ],
+      "sections": [
+        {
+          "h": "Resumen",
+          "table": {
+            "head": [
+              "",
+              "Lightroom",
+              "App submarina (UnderBlue)"
+            ],
+            "rows": [
+              [
+                "Pensada para",
+                "Todo tipo de fotos, con control manual total",
+                "Solo fotos y vídeos submarinos"
+              ],
+              [
+                "Cómo corriges el color",
+                "Varios pasos: balance de blancos, mezclador de color, máscaras, eliminar neblina",
+                "Eliges un efecto, lo comparas con el original y guardas"
+              ],
+              [
+                "Tiempo por foto",
+                "Minutos, según la foto y tu experiencia",
+                "Segundos"
+              ],
+              [
+                "Dispositivos",
+                "iPhone, iPad, Android, Mac, Windows, web",
+                "iPhone; Mac (app aparte)"
+              ],
+              [
+                "Precio (EE. UU.)",
+                "App móvil gratis con la mayoría de herramientas. Plan Lightroom: 11,99 USD al mes (plan anual) o 119,88 USD al año",
+                "Gratis con límites. Pro, compra única: 14,99 USD en iPhone, 19,99 USD en Mac"
+              ],
+              [
+                "Funciones de pago",
+                "Máscaras, edición por lotes, edición RAW, pincel corrector, sincronización en la nube",
+                "Pro quita la marca de agua y desbloquea fotos ilimitadas, vídeo completo y 4K"
+              ],
+              [
+                "Archivos RAW",
+                "Sí, con un plan de pago en el móvil",
+                "Sí, desde la app Archivos"
+              ],
+              [
+                "Vídeo",
+                "Ajustes preestablecidos y algunos controles",
+                "Corrección de color completa y estable de un fotograma a otro"
+              ],
+              [
+                "Dónde se procesa",
+                "En tu dispositivo, con sincronización en la nube en un plan de pago",
+                "En tu dispositivo, sin cuenta y sin subir nada"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Lo que Lightroom hace bien",
+          "ul": [
+            "Control total: tú decides cada control, en toda la foto o solo en una parte.",
+            "Máscaras: selecciona el sujeto o el fondo con IA y edita cada uno por separado.",
+            "Limpieza: el pincel corrector quita las motas blancas de las partículas en el agua.",
+            "Edición RAW: los archivos RAW guardan más color con el que trabajar.",
+            "Una biblioteca para todas tus fotos, no solo las de buceo."
+          ]
+        },
+        {
+          "h": "Dónde Lightroom se complica bajo el agua",
+          "ul": [
+            "Cada foto necesita su propio ajuste. El color cambia con la profundidad, la distancia y la luz, así que un mismo ajuste rara vez sirve para toda la inmersión.",
+            "Los controles de balance de blancos tienen límites. Algunos buceadores cuentan que el matiz ya está al máximo y la foto sigue verde.",
+            "Hay muchos pasos: balance de blancos, color, contraste y neblina, y luego máscaras. Una buena edición puede llevar minutos por foto.",
+            "El vídeo tiene menos opciones. En el móvil, un ajuste preestablecido en un vídeo aplica solo los controles compatibles con vídeo.",
+            "Herramientas clave para fotos de buceo, como las máscaras, la edición por lotes y la edición RAW, requieren un plan de pago en el móvil."
+          ],
+          "src": [
+            {
+              "label": "Preguntas frecuentes de Lightroom para móvil (Adobe, en inglés)",
+              "href": "https://helpx.adobe.com/lightroom/mobile/get-started/adobe-lightroom-on-mobile-faq.html"
+            },
+            {
+              "label": "Comunidad de Adobe",
+              "href": "https://community.adobe.com/questions-675/lightroom-white-balance-tint-adjust-limitation-underwater-photo-986663"
+            }
+          ]
+        },
+        {
+          "h": "Qué hace distinto una app submarina",
+          "p": [
+            "Una app de corrección de color submarina está hecha para una sola tarea. Sabe que el agua absorbe primero la luz roja y amarilla, y devuelve ese color en un paso.",
+            "UnderBlue calcula la profundidad de la escena y corrige de forma distinta lo cercano y lo lejano. Eliges un efecto, como Buceo natural, Tropical o Buceo profundo, y lo comparas con el original. Puedes ajustar la intensidad, mover un punto en el panel LUT de frío a cálido o usar Personalizado. Los vídeos conservan su velocidad de fotogramas y su audio, y el color se mantiene estable. En un Mac, corriges una inmersión entera de una vez."
+          ]
+        },
+        {
+          "h": "Si usas Lightroom: los pasos básicos",
+          "p": [
+            "El tutorial submarino de Adobe sigue este orden:"
+          ],
+          "ul": [
+            "Balance de blancos: usa el cuentagotas en algo que deba ser neutro, o calienta la temperatura y lleva el matiz hacia el magenta.",
+            "Mezclador de color: afina los colores que aún no están bien.",
+            "Luz: ajusta la exposición, los blancos y los negros.",
+            "Máscaras: selecciona el sujeto y el fondo y edítalos por separado.",
+            "Efectos: añade textura, claridad y eliminar neblina al sujeto para quitar el aspecto turbio.",
+            "Eliminar: borra las partículas flotantes con el pincel corrector."
+          ],
+          "src": {
+            "label": "Editar fotos submarinas (Adobe, en inglés)",
+            "href": "https://www.adobe.com/learn/lightroom-cc/web/underwater-photo-editing"
+          }
+        },
+        {
+          "h": "Usa los dos",
+          "p": [
+            "Muchos buceadores no tienen que elegir. Corrige el color de toda la inmersión en una app submarina en pocos minutos. Después abre tus dos o tres mejores fotos en Lightroom para recortar, usar máscaras y limpiar.",
+            "Haz la gran corrección de color en un solo sitio. Apilar ediciones muy fuertes baja la calidad."
+          ]
+        },
+        {
+          "h": "¿Cuál elegir?",
+          "ul": [
+            "Quieres color natural rápido, en tu iPhone, sin aprender un editor: una app submarina como UnderBlue.",
+            "También corriges vídeo: una app submarina. Las herramientas de vídeo de Lightroom son limitadas.",
+            "Ya pagas Lightroom y te gusta editar cada foto a mano: Lightroom.",
+            "Editas en Windows o Android: Lightroom. UnderBlue es solo para iPhone y Mac.",
+            "Haces cientos de fotos por viaje: UnderBlue para Mac en un solo lote y luego Lightroom para las mejores."
+          ]
+        },
+        {
+          "h": "Sobre esta comparativa",
+          "p": [
+            "Los datos de Lightroom vienen de las páginas de ayuda y el tutorial de Adobe, consultados el 23 de diciembre de 2026. El precio es el del plan Lightroom (1 TB) en EE. UU. desde el 15 de enero de 2025; los precios cambian según el país. Los datos de UnderBlue vienen de su página del App Store. Las apps cambian, así que consulta lo último en cada sitio.",
+            "Adobe y Lightroom son marcas de Adobe. UnderBlue no tiene relación con Adobe."
+          ],
+          "src": {
+            "label": "Precio del plan Lightroom (1 TB) (Adobe, en inglés)",
+            "href": "https://helpx.adobe.com/lightroom/desktop/kb/lightroom-1tb-plan-faq.html"
+          }
+        },
+        {
+          "h": "Preguntas frecuentes",
+          "qa": [
+            {
+              "q": "¿Puede Lightroom corregir fotos submarinas?",
+              "a": "Sí. Usa el balance de blancos, el mezclador de color, las máscaras y eliminar neblina. Da control total, pero cada foto necesita varios pasos, y las fotos muy azules o verdes pueden llegar al límite de los controles de balance de blancos."
+            },
+            {
+              "q": "¿Lightroom es gratis?",
+              "a": "La app Lightroom para móvil es gratis con la mayoría de herramientas de edición. Las máscaras, la edición por lotes, la edición RAW, el pincel corrector y la sincronización en la nube requieren un plan de pago."
+            },
+            {
+              "q": "¿Hay un ajuste preestablecido de Lightroom para fotos submarinas?",
+              "a": "Puedes crear o comprar ajustes, pero uno solo rara vez sirve para toda una inmersión, porque el color cambia con la profundidad y la distancia. Una app submarina se adapta a cada foto."
+            },
+            {
+              "q": "¿Puedo usar UnderBlue y Lightroom juntos?",
+              "a": "Sí. Corrige el color en UnderBlue, guarda la foto y ábrela en Lightroom para recortar, usar máscaras o limpiar."
+            },
+            {
+              "q": "¿UnderBlue abre archivos RAW?",
+              "a": "Sí. UnderBlue importa archivos RAW de cámara desde la app Archivos, además de fotos desde la app Fotos."
+            }
+          ]
+        }
+      ],
+      "cta": "Prueba UnderBlue con tus propias fotos de buceo y compáralo con tu edición en Lightroom."
+    },
     "fix-blue-green-underwater-photos": {
       "modified": "2026-12-22",
       "published": "2026-11-18",

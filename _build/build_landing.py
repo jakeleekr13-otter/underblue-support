@@ -48,7 +48,7 @@ ROOT = Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "_build" / "guides"
 GUIDE_ORDER = ["underwater-photo-tips", "underwater-video-tips", "snorkeling-photo-tips",
                "smartphone-underwater-housing", "action-camera-underwater", "underwater-red-filter",
-               "underwater-color-correction-apps", "fix-blue-green-underwater-photos",
+               "underwater-color-correction-apps", "lightroom-vs-underwater-color-correction-apps", "fix-blue-green-underwater-photos",
                "underwater-video-color-correction", "batch-underwater-photos-mac"]
 
 # Two or three guides on the same topic, linked inside each guide's article.
@@ -63,6 +63,7 @@ RELATED = {
     "underwater-color-correction-apps": ["fix-blue-green-underwater-photos", "underwater-video-color-correction", "batch-underwater-photos-mac"],
     "fix-blue-green-underwater-photos": ["underwater-color-correction-apps", "underwater-red-filter", "underwater-photo-tips"],
     "underwater-video-color-correction": ["underwater-video-tips", "underwater-color-correction-apps", "batch-underwater-photos-mac"],
+    "lightroom-vs-underwater-color-correction-apps": ["underwater-color-correction-apps", "fix-blue-green-underwater-photos", "batch-underwater-photos-mac"],
     "batch-underwater-photos-mac": ["underwater-color-correction-apps", "fix-blue-green-underwater-photos", "underwater-video-color-correction"],
 }
 
