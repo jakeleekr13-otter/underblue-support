@@ -329,10 +329,16 @@ def load_guides():
     return out
 
 
+def art(slug):
+    """A guide's picture: a real photo (.jpg) where there is one, else the drawing (.svg)."""
+    ext = "jpg" if (ROOT / "assets" / "guides" / f"{slug}.jpg").exists() else "svg"
+    return f"assets/guides/{slug}.{ext}"
+
+
 def guide_list(key, guides, up, skip=None):
     g = guides[key]["guides"]
     return "\n".join(
-        f'      <li><img src="{up}assets/guides/{s}.svg" width="640" height="320" loading="lazy" alt="{html.escape(g[s]["h1"])}">'
+        f'      <li><img src="{up}{art(s)}" width="640" height="320" loading="lazy" alt="{html.escape(g[s]["h1"])}">'
         f'<a href="{up}{dict((l[0], l[1]) for l in LOCALES)[key]}guides/{s}/">{html.escape(g[s]["h1"])}</a>'
         f'<span class="muted small">{html.escape(g[s]["description"])}</span></li>'
         for s in GUIDE_ORDER if s in g and s != skip
@@ -615,7 +621,7 @@ def guide_page(loc, slug, guides):
   <header class="article-head">
     <p class="muted small"><a href="{up}{rel}">UnderBlue</a> › <a href="{up}{rel}guides/">{e(ui["guides_h"])}</a></p>
     <h1>{e(g["h1"])}</h1>
-    <img class="art" src="{up}assets/guides/{slug}.svg" width="640" height="320" alt="{e(g["h1"])}">
+    <img class="art" src="{up}{art(slug)}" width="640" height="320" alt="{e(g["h1"])}">
 {intro}
   </header>
 
