@@ -421,6 +421,7 @@
       "modified": "2026-12-22"
     },
     "lightroom-vs-underwater-color-correction-apps": {
+      "modified": "2026-12-26",
       "published": "2026-12-23",
       "title": "Lightroom vs Underwater Color Correction Apps: Which to Use | UnderBlue",
       "description": "Lightroom or a one-tap underwater app for blue dive photos? Price, steps, video and limits compared, from Adobe's own pages and the App Store.",
@@ -521,7 +522,7 @@
           "h": "What an underwater app does differently",
           "p": [
             "An underwater color correction app is built for one job. It knows the water removed red and yellow light, and it puts that color back in one step.",
-            "UnderBlue estimates depth in the scene and corrects near and far parts differently. You pick a look, such as Natural Dive, Tropical or Deep Dive, and compare it with the original. You can set the strength, move one dot on the LUT pad from cool to warm, or use Custom sliders. Videos keep their frame rate and audio, and the color stays stable from frame to frame. On a Mac, you can correct a whole dive in one batch."
+            "UnderBlue estimates depth in the scene and corrects near and far parts differently. You pick a look, such as Natural Dive, Tropical, Deep Dive or True Color, and compare it with the original. You can set the strength, move one dot on the LUT pad from cool to warm, or use Custom sliders. Videos keep their frame rate and audio, and the color stays stable from frame to frame. On a Mac, you can correct a whole dive in one batch."
           ]
         },
         {

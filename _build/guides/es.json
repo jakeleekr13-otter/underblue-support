@@ -405,6 +405,7 @@
       "modified": "2026-12-22"
     },
     "lightroom-vs-underwater-color-correction-apps": {
+      "modified": "2026-12-26",
       "published": "2026-12-23",
       "title": "Lightroom o app de color submarino: cuál usar | UnderBlue",
       "description": "¿Lightroom o una app de un toque para fotos de buceo azules? Precio, pasos, vídeo y límites comparados, con datos de Adobe y del App Store.",
@@ -505,7 +506,7 @@
           "h": "Qué hace distinto una app submarina",
           "p": [
             "Una app de corrección de color submarina está hecha para una sola tarea. Sabe que el agua absorbe primero la luz roja y amarilla, y devuelve ese color en un paso.",
-            "UnderBlue calcula la profundidad de la escena y corrige de forma distinta lo cercano y lo lejano. Eliges un efecto, como Buceo natural, Tropical o Buceo profundo, y lo comparas con el original. Puedes ajustar la intensidad, mover un punto en el panel LUT de frío a cálido o usar Personalizado. Los vídeos conservan su velocidad de fotogramas y su audio, y el color se mantiene estable. En un Mac, corriges una inmersión entera de una vez."
+            "UnderBlue calcula la profundidad de la escena y corrige de forma distinta lo cercano y lo lejano. Eliges un efecto, como Buceo natural, Tropical, Buceo profundo o Color real, y lo comparas con el original. Puedes ajustar la intensidad, mover un punto en el panel LUT de frío a cálido o usar Personalizado. Los vídeos conservan su velocidad de fotogramas y su audio, y el color se mantiene estable. En un Mac, corriges una inmersión entera de una vez."
           ]
         },
         {
