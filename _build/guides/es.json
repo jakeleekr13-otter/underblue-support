@@ -104,7 +104,7 @@
       "cta": "UnderBlue corrige el color de todo el clip y lo mantiene estable de un fotograma a otro. Conserva la frecuencia de fotogramas, la sincronización y el audio originales. También puede exportar vídeo HDR si el vídeo original y tu iPhone lo admiten."
     },
     "smartphone-underwater-housing": {
-      "modified": "2026-12-22",
+      "modified": "2026-12-27",
       "title": "Cómo usar una carcasa submarina para móvil | UnderBlue",
       "description": "Cómo usar una carcasa submarina para móvil en snorkel y buceo. Por qué no basta con un móvil resistente al agua, cómo comprobar que no hay fugas y cómo conseguir mejores fotos y vídeos.",
       "h1": "Cómo usar una carcasa submarina para móvil",
@@ -130,11 +130,13 @@
           "Si la carcasa necesita el móvil sin funda, quítasela.",
           "Ajusta el Bloqueo automático a un tiempo más largo para que la pantalla siga encendida.",
           "Cierra la carcasa en un lugar fresco y seco, no al sol. Así ayudas a evitar el vaho. Añade un inserto antivaho si la carcasa lo incluye."]},
+        {"h": "Configura la cámara del iPhone en tierra", "ul": ["Averigua qué botón hace la foto. En la app Cámara del iPhone, cualquiera de los dos botones de volumen sirve de obturador. Si tu carcasa tiene su propia app, aprende sus botones.", "Para hacer una ráfaga con un botón, ve a Ajustes > Cámara y activa «Botón de subir volumen para ráfaga». Después, mantén pulsado el botón de subir volumen.", "Abre la app de cámara que vayas a usar antes de cerrar la carcasa. Puede que no puedas cambiar de app bajo el agua.", "Haz unas fotos de prueba con la carcasa cerrada y comprueba que sus bordes no salgan en la imagen."], "src": [{"label": "Aspectos básicos de la cámara del iPhone (Soporte técnico de Apple)", "href": "https://support.apple.com/es-es/guide/iphone/iph263472f78/ios"}, {"label": "Hacer fotos en ráfaga (Soporte técnico de Apple)", "href": "https://support.apple.com/es-es/guide/iphone/ipha42c55cd0/ios"}]},
         {"h": "En el agua", "ul": [
           "Ponte una correa de muñeca o un cordón.",
           "Comprueba si hay agua dentro durante los primeros minutos.",
           "Si ves agua, saca la carcasa del agua en cuanto sea seguro.",
           "Usa la cámara principal (1×) y apaga el flash. El flash puede reflejarse dentro de la carcasa."]},
+        {"h": "Haz la foto", "ul": ["Acércate. Cuanta menos agua haya entre el móvil y el sujeto, más color y nitidez tendrá la foto. No uses el zoom.", "Haz tus primeras fotos a poca profundidad. Cerca de la superficie hay más luz y más rojo.", "Sujeta el móvil con las dos manos y quédate quieto antes de pulsar el botón.", "Haz varias fotos de cada sujeto. Los peces se mueven y bajo el agua cuesta revisar una pantalla pequeña.", "No toques ni persigas a los animales marinos para hacer una foto."]},
         {"h": "Agua fría y barcos al sol", "p": [
           "La temperatura causa la mayoría de los problemas de vaho y de calor."
         ], "ul": [
@@ -143,7 +145,8 @@
           "Una carcasa cerrada en una habitación con aire acondicionado puede empañarse por fuera en una cubierta caliente y húmeda. Deja que se adapte a la sombra y limpia el cristal."
         ]},
         {"h": "Después de la inmersión", "p": [
-          "Aclara la carcasa cerrada con agua dulce. Sécala antes de abrirla. Mantenla fuera del sol directo."]}
+          "Aclara la carcasa cerrada con agua dulce. Sécala antes de abrirla. Mantenla fuera del sol directo."]},
+        {"h": "Preguntas frecuentes", "qa": [{"q": "¿Puedo meterme en el mar con el iPhone sin carcasa?", "a": "Mejor no. Apple desaconseja nadar con un iPhone o sumergirlo a propósito, y la garantía no cubre los daños causados por líquidos."}, {"q": "¿Por qué la pantalla táctil no funciona bien bajo el agua?", "a": "La pantalla detecta el dedo por contacto y el agua la confunde. Usa una carcasa con botones o con una cubierta pensada para tocar bajo el agua."}, {"q": "¿Por qué salen azules las fotos submarinas del iPhone?", "a": "El agua absorbe primero la luz roja, así que quedan el azul y el verde. Acércate, quédate a poca profundidad y corrige el color después de la inmersión."}]}
       ],
       "cta": "Las fotos y los vídeos hechos con una carcasa siguen saliendo azules o verdes. Ábrelos en UnderBlue desde tu fototeca, o compártelos con UnderBlue desde la app Fotos."
     },
@@ -584,7 +587,7 @@
       "cta": "Prueba UnderBlue con tus propias fotos de buceo y compáralo con tu edición en Lightroom."
     },
     "fix-blue-green-underwater-photos": {
-      "modified": "2026-12-22",
+      "modified": "2026-12-27",
       "published": "2026-11-18",
       "title": "Cómo arreglar las fotos submarinas azules y verdes | UnderBlue",
       "description": "Por qué las fotos submarinas salen azules o verdes y cómo arreglarlas. Qué hacer durante la inmersión, cómo editar el color después y una corrección rápida con una app.",
@@ -625,6 +628,7 @@
             "Haz las fotos en RAW si tu cámara puede. RAW conserva más color con el que trabajar."
           ]
         },
+        {"h": "Balance de blancos bajo el agua: ajustarlo o corregirlo después", "p": ["El balance de blancos le dice a la cámara qué es el blanco con la luz que tienes alrededor. Bajo el agua, los preajustes como «Luz del día» o «Nublado» no suelen bastar."], "ul": ["Cámara con balance de blancos personalizado y sin estrobo: apunta a algo blanco a tu profundidad, como una pizarra, y guarda la lectura. El manual de tu cámara explica los pasos.", "Haz una lectura nueva cuando cambies de profundidad. La luz cambia con ella.", "Con estrobo: no uses una lectura hecha en el agua azul. La luz del estrobo ya se parece a la luz del día y el sujeto puede quedar demasiado rojo.", "Fotos RAW: puedes cambiar el balance de blancos después de la inmersión. Un buen ajuste en el agua sigue ayudando, porque las ediciones muy fuertes bajan la calidad.", "Vídeo: si tu cámara lo permite, evita el balance de blancos automático. Puede cambiar durante un clip."], "src": {"label": "Recovering Color in Underwater Photography (Divers Alert Network, en inglés)", "href": "https://dan.org/alert-diver/article/recovering-color-in-underwater-photography/"}},
         {
           "h": "Una forma más rápida: arréglalo con una app",
           "p": [
