@@ -1025,6 +1025,93 @@
         ]}
       ],
       "cta": "UnderBlue corrige vídeos submarinos en tu iPhone y mantiene el color estable en todo el clip. Con UnderBlue Pro admite vídeo 4K y HDR."
+    },
+    "gopro-underwater-video-color-correction": {
+      "modified": "2026-12-27",
+      "published": "2026-12-27",
+      "title": "Corregir el color de vídeos GoPro submarinos en iPhone | UnderBlue",
+      "description": "¿Tus vídeos de buceo con GoPro salen azules o verdes? Cópialos al iPhone con Quik o un lector de tarjetas, corrige el color y exporta. Pasos y límites gratis.",
+      "h1": "Cómo corregir vídeos submarinos de GoPro en tu iPhone",
+      "intro": [
+        "El agua se come primero la luz roja, así que los vídeos de buceo con GoPro suelen salir azules o verdes. Puedes arreglarlos en el iPhone, sin ordenador.",
+        "Así se sacan los clips de la cámara, se corrige el color y se guarda el resultado."
+      ],
+      "sections": [
+        {
+          "h": "Copia los clips al iPhone",
+          "ul": [
+            "Con la app GoPro Quik: conecta la cámara, abre sus archivos y guarda en el móvil los clips que quieras.",
+            "Con un lector de tarjetas: pon la microSD en un lector compatible con tu iPhone, abre la app Archivos y copia los clips.",
+            "Copia solo lo que quieras conservar. Los vídeos de buceo pesan mucho: mira antes el espacio libre."
+          ],
+          "p_after": [
+            "No borres los originales de la tarjeta hasta comprobar las copias."
+          ],
+          "src": [
+            {
+              "label": "GoPro: ver y copiar archivos en Quik (en inglés)",
+              "href": "https://community.gopro.com/s/article/GoPro-Quik-How-to-View-Copy-and-Delete-Media?language=en_US"
+            },
+            {
+              "label": "Apple: conectar almacenamiento externo al iPhone (en inglés)",
+              "href": "https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios"
+            }
+          ]
+        },
+        {
+          "h": "Corrige el color en UnderBlue",
+          "ul": [
+            "Abre UnderBlue y elige el clip desde Fotos, o usa Importar desde Archivos.",
+            "Elige un efecto, como Buceo natural, Tropical, Buceo profundo o Color real, y ajusta la intensidad.",
+            "Compara con el original. Para más control, usa Personalizado.",
+            "Si el clip está de lado, pulsa Girar."
+          ],
+          "p_after": [
+            "UnderBlue analiza el clip por escenas, así que la corrección puede cambiar al bajar o al subir. Todo se procesa en tu iPhone, sin subir nada."
+          ]
+        },
+        {
+          "h": "Exporta y guarda",
+          "ul": [
+            "Elige Original o 1080p y una calidad: Alta, Estándar o Ligera.",
+            "Deja UnderBlue abierta y la pantalla encendida hasta que termine. Si sales de la app, se cancela.",
+            "Guarda el resultado en Fotos."
+          ]
+        },
+        {
+          "h": "Qué es gratis",
+          "p": [
+            "La prueba gratuita exporta un vídeo cada 24 horas: los primeros 10 segundos, hasta 1080p SDR, con una pequeña marca de agua. UnderBlue Pro exporta la duración completa, hasta la resolución original, 4K incluido, y HDR cuando es compatible."
+          ]
+        },
+        {
+          "h": "Consejos para vídeos de GoPro",
+          "ul": [
+            "Corrige cada clip antes de unirlos. A distintas profundidades hacen falta ajustes distintos.",
+            "Esta guía es para vídeo con color normal. Si grabaste en un perfil plano o logarítmico, conviértelo antes.",
+            "Si usaste un filtro rojo, empieza con menos intensidad.",
+            "La próxima vez acércate más. La corrección no recupera un color que nunca se grabó."
+          ]
+        },
+        {
+          "h": "Preguntas frecuentes",
+          "qa": [
+            {
+              "q": "¿Sirve con otras cámaras de acción?",
+              "a": "UnderBlue abre los vídeos que tu iPhone puede reproducir, como los MP4 y MOV habituales."
+            },
+            {
+              "q": "¿Puedo corregir también las fotos de GoPro?",
+              "a": "Sí. Importa una foto JPEG igual. La prueba gratuita exporta 3 fotos y después 1 cada 24 horas."
+            },
+            {
+              "q": "¿UnderBlue es de GoPro?",
+              "a": "No. UnderBlue es una app independiente y no está afiliada a GoPro."
+            }
+          ]
+        }
+      ],
+      "cta": "UnderBlue corrige el color del vídeo submarino en tu iPhone. Pruébala con un clip tuyo de GoPro."
     }
   }
 }

@@ -1023,6 +1023,93 @@
         ]}
       ],
       "cta": "UnderBlue 在 iPhone 上校正水下视频，并让整段视频的色彩保持稳定。UnderBlue Pro 支持 4K 和 HDR 视频。"
+    },
+    "gopro-underwater-video-color-correction": {
+      "modified": "2026-12-27",
+      "published": "2026-12-27",
+      "title": "如何在 iPhone 上给 GoPro 水下视频调色 | UnderBlue",
+      "description": "GoPro 潜水视频偏蓝或偏绿？用 Quik 或读卡器拷到 iPhone，校色后导出。这里有步骤、技巧和免费范围。",
+      "h1": "在 iPhone 上给 GoPro 水下视频调色",
+      "intro": [
+        "水中最先消失的是红光，所以 GoPro 潜水视频常常偏蓝或偏绿。不用电脑，在 iPhone 上就能修。",
+        "下面是把片段从相机拷出来、校色并保存的步骤。"
+      ],
+      "sections": [
+        {
+          "h": "把片段拷到 iPhone",
+          "ul": [
+            "用 GoPro Quik App：连接相机，打开相机里的素材，把需要的片段存到手机。",
+            "用读卡器：把 microSD 卡插进适配 iPhone 的读卡器，打开“文件”App 拷贝片段。",
+            "只拷要保留的内容。潜水视频很大，先看看剩余空间。"
+          ],
+          "p_after": [
+            "确认拷贝没问题之前，先别删卡里的原片。"
+          ],
+          "src": [
+            {
+              "label": "GoPro：在 Quik 中查看和拷贝素材（英文）",
+              "href": "https://community.gopro.com/s/article/GoPro-Quik-How-to-View-Copy-and-Delete-Media?language=en_US"
+            },
+            {
+              "label": "Apple：给 iPhone 连接外部储存设备（英文）",
+              "href": "https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios"
+            }
+          ]
+        },
+        {
+          "h": "在 UnderBlue 里校色",
+          "ul": [
+            "打开 UnderBlue，从照片里选片段，或用“从文件导入”。",
+            "选一个效果，例如自然潜水、热带、深潜或真实色彩，再设定强度。",
+            "和原片对比。想细调就用“自定义”。",
+            "画面是横躺的就点“旋转”。"
+          ],
+          "p_after": [
+            "UnderBlue 会把片段分场景分析，下潜或上升时校色也会跟着变化。处理都在 iPhone 上完成，不上传。"
+          ]
+        },
+        {
+          "h": "导出并保存",
+          "ul": [
+            "选择“原始”或 1080p，再选画质：高画质、标准或小文件。",
+            "导出完成前让 UnderBlue 保持打开、屏幕常亮。离开 App 会取消导出。",
+            "把结果保存到照片。"
+          ]
+        },
+        {
+          "h": "免费能做什么",
+          "p": [
+            "免费试用每 24 小时可导出 1 个视频：前 10 秒，最高 1080p SDR，带一个小水印。UnderBlue Pro 可导出完整长度，最高到原始分辨率（含 4K），支持时还可导出 HDR。"
+          ]
+        },
+        {
+          "h": "GoPro 素材小技巧",
+          "ul": [
+            "拼接之前先逐段校色。深度不同，设置也不同。",
+            "本文针对普通色彩拍摄的素材。如果用了平淡或 Log 色彩，请先转换。",
+            "如果用过红色滤镜，强度从低一点开始。",
+            "下次靠拍摄对象近一些。没有记录下来的颜色，校色也补不回来。"
+          ]
+        },
+        {
+          "h": "常见问题",
+          "qa": [
+            {
+              "q": "其他运动相机也能用吗？",
+              "a": "UnderBlue 可以打开 iPhone 能播放的视频文件，例如常见的 MP4 和 MOV。"
+            },
+            {
+              "q": "GoPro 照片也能校色吗？",
+              "a": "可以，JPEG 照片用同样的方法导入。免费试用可导出 3 张照片，之后每 24 小时 1 张。"
+            },
+            {
+              "q": "UnderBlue 是 GoPro 出的吗？",
+              "a": "不是。UnderBlue 是独立的 App，与 GoPro 没有关联。"
+            }
+          ]
+        }
+      ],
+      "cta": "UnderBlue 在 iPhone 上给水下视频校色。用你自己拍的 GoPro 片段试试看。"
     }
   }
 }
