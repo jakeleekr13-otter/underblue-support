@@ -104,7 +104,7 @@
       "cta": "UnderBlue corrects the color of the whole clip and keeps it steady from frame to frame. It keeps the original frame rate, timing and sound. It can also export HDR video when the source and your iPhone support it."
     },
     "smartphone-underwater-housing": {
-      "modified": "2026-12-22",
+      "modified": "2027-01-02",
       "title": "How to Take Pictures Underwater with an iPhone | UnderBlue",
       "description": "How to take pictures underwater with an iPhone: choose a housing, test it for leaks, set up the camera, take the shot and fix the blue color after.",
       "h1": "How to take pictures underwater with an iPhone",
@@ -114,7 +114,7 @@
       ],
       "sections": [
         {"h": "A water-resistant phone is not a dive camera", "p": [
-          "iPhone 15, iPhone 16 and iPhone 17 models are rated IP68: up to 6 meters for up to 30 minutes. But Apple advises against swimming with an iPhone or putting it under water on purpose.",
+          "iPhone models from iPhone 12 up to iPhone 18 Pro and iPhone Duo are rated IP68: up to 6 meters for up to 30 minutes. But Apple advises against swimming with an iPhone or putting it under water on purpose.",
           "Water resistance can also get weaker over time. Liquid damage is not covered by the warranty. Use a housing for any swim, snorkel or dive."],
           "src": {"label": "About splash, water, and dust resistance of iPhone 7 and later (Apple Support)", "href": "https://support.apple.com/en-us/108039"}},
         {"h": "Choose the right housing", "ul": [
@@ -162,7 +162,7 @@
           {"q": "Why are my iPhone underwater photos blue?", "a": "Water absorbs red light first, so blue and green are left. Get closer, stay shallow and correct the color after the dive."}
         ]}
       ],
-      "cta": "Photos and videos from a housing still look blue or green. Open them in UnderBlue from your photo library, or share them to UnderBlue from the Photos app."
+      "cta": "Photos and videos from a housing still look blue or green. Open them in UnderBlue from your photo library, or share them to UnderBlue from the Photos app. UnderBlue needs iOS 26 or later."
     },
     "action-camera-underwater": {
       "modified": "2026-12-22",
@@ -232,7 +232,7 @@
             "rows": [
               [
                 "Devices",
-                "iPhone; Mac (separate app)",
+                "iPhone (iOS 26 or later); Mac (separate app, macOS 26 and Apple silicon)",
                 "iPhone, iPad, Mac",
                 "iPhone, Mac (Apple silicon), Android",
                 "iPhone, iPad, Mac",
@@ -259,7 +259,7 @@
               ],
               [
                 "Free use",
-                "iPhone: 3 photos, then 1 photo and a 10-second video clip every 24 hours, with a watermark. Mac: 1 photo and one 10-second video",
+                "iPhone and Mac: 3 photos, then 1 photo and a 10-second video clip every 24 hours, with a watermark",
                 "Unlimited photos with a watermark",
                 "One-tap correction. Users report a daily limit and a watermark without VIP",
                 "Exports have a watermark",
@@ -418,10 +418,10 @@
         ]}
       ],
       "cta": "Try UnderBlue on your own dive photos.",
-      "modified": "2026-12-22"
+      "modified": "2027-01-02"
     },
     "lightroom-vs-underwater-color-correction-apps": {
-      "modified": "2026-12-26",
+      "modified": "2027-01-02",
       "published": "2026-12-23",
       "title": "Lightroom vs Underwater Color Correction Apps | UnderBlue",
       "description": "Lightroom or a one-tap underwater app for blue dive photos? Price, steps, video and limits compared, from Adobe's own pages and the App Store.",
@@ -458,7 +458,7 @@
               [
                 "Devices",
                 "iPhone, iPad, Android, Mac, Windows, web",
-                "iPhone; Mac (separate app)"
+                "iPhone (iOS 26 or later); Mac (separate app, macOS 26 and Apple silicon)"
               ],
               [
                 "Price (US)",
@@ -681,7 +681,7 @@
       "cta": "A blue photo is not lost. Try UnderBlue on your own dive photos."
     },
     "batch-underwater-photos-mac": {
-      "modified": "2026-12-22",
+      "modified": "2027-01-02",
       "published": "2026-11-18",
       "app": "mac",
       "title": "Fix the Color of a Whole Dive on Mac, in One Batch | UnderBlue",
@@ -729,7 +729,7 @@
         {
           "h": "Free and Pro",
           "p": [
-            "You can try one photo export and one 10-second video for free. UnderBlue Pro is a one-time purchase of $19.99 on the US Mac App Store. It unlocks batch processing, unlimited photos, full-length video and supported 4K and HDR export."
+            "The free trial works as on iPhone: 3 photos, then 1 photo every 24 hours, and the first 10 seconds of 1 video every 24 hours, all with a watermark. One free run takes only the free exports you have left, so a whole dive needs Pro. UnderBlue Pro is a one-time purchase of $19.99 on the US Mac App Store. It unlocks batch processing, unlimited photos, full-length video and supported 4K and HDR export."
           ]
         },
         {
@@ -1056,7 +1056,7 @@
       "cta": "UnderBlue corrects underwater video on your iPhone and keeps the color steady through the whole clip. It supports 4K and HDR video with UnderBlue Pro."
     },
     "gopro-underwater-video-color-correction": {
-      "modified": "2026-12-27",
+      "modified": "2027-01-02",
       "published": "2026-12-27",
       "title": "How to Fix GoPro Underwater Video on iPhone | UnderBlue",
       "description": "GoPro dive footage looks blue or green? Copy the clips to your iPhone with Quik or a card reader, correct the color and export. Steps, tips and free limits.",
@@ -1110,7 +1110,7 @@
         {
           "h": "What is free",
           "p": [
-            "The free trial exports one video every 24 hours: the first 10 seconds, up to 1080p SDR, with a small watermark. UnderBlue Pro exports the full length, up to the source resolution including 4K, and HDR where supported."
+            "The free trial exports one video every 24 hours: the first 10 seconds, up to 1080p SDR, with a small watermark. UnderBlue Pro exports the full length, up to the source resolution including 4K, and HDR where supported. UnderBlue needs iOS 26 or later."
           ]
         },
         {

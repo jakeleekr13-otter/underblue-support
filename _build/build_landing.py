@@ -279,7 +279,7 @@ MAC = {
    "Todo se procesa en tu Mac. Sin cuenta y sin subir nada a la nube."
   ],
   "mac_pro": "Pruébala gratis. UnderBlue Pro es un pago único. Desbloquea el procesamiento por lotes, el vídeo completo y la exportación en 4K y HDR.",
-  "mac_req": "Requiere macOS 26 o posterior y un Mac con chip de Apple (M1 o posterior). La app de Mac está en inglés.",
+  "mac_req": "Requiere macOS 26 o posterior y un Mac con chip de Apple (M1 o posterior).",
   "mac_shots": [
    "Antes y después en Mac",
    "Arrastra una carpeta desde el Finder",

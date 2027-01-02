@@ -104,7 +104,7 @@
       "cta": "UnderBlue 會修正整段影片的色彩，並讓每一格畫面的色彩保持穩定。它會保留原始影格速率、時序和音訊。如果原始影片和你的 iPhone 都支援，也可以匯出 HDR 影片。"
     },
     "smartphone-underwater-housing": {
-      "modified": "2026-12-27",
+      "modified": "2027-01-02",
       "title": "手機潛水殼怎麼用？水下拍攝使用指南 | UnderBlue",
       "description": "浮潛和潛水時如何使用手機潛水殼。為什麼防水手機還不夠、如何檢查漏水，以及怎麼拍出更好的水中照片和影片。",
       "h1": "手機潛水殼的使用方法",
@@ -114,7 +114,7 @@
       ],
       "sections": [
         {"h": "防水手機不等於潛水相機", "p": [
-          "iPhone 15、iPhone 16 和 iPhone 17 機型的防水等級為 IP68：最深 6 公尺，最長 30 分鐘。但 Apple 建議不要帶著 iPhone 游泳，也不要故意把它放進水裡。",
+          "從 iPhone 12 到 iPhone 18 Pro 和 iPhone Duo 的機型，防水等級為 IP68：最深 6 公尺，最長 30 分鐘。但 Apple 建議不要帶著 iPhone 游泳，也不要故意把它放進水裡。",
           "防水能力也可能隨著時間減弱。液體造成的損壞不在保固範圍內。只要是游泳、浮潛或潛水，都請使用潛水殼。"],
           "src": {"label": "關於 iPhone 7 和後續機型的防潑、防水與防塵功能（Apple 支援）", "href": "https://support.apple.com/zh-tw/108039"}},
         {"h": "選對潛水殼", "ul": [
@@ -148,7 +148,7 @@
           "關緊的潛水殼要用清水沖洗。打開前先擦乾。避免陽光直射。"]},
         {"h": "常見問題", "qa": [{"q": "不用潛水殼可以帶 iPhone 下海嗎？", "a": "不建議。Apple 建議不要帶著 iPhone 游泳，也不要故意把它放進水裡，液體造成的損壞也不在保固範圍內。"}, {"q": "為什麼觸控螢幕在水中不好用？", "a": "螢幕靠觸摸感應手指，水會干擾它。請使用有按鈕的潛水殼，或附水下觸控層的潛水殼。"}, {"q": "為什麼 iPhone 拍的水下照片偏藍？", "a": "水最先吸收紅光，所以剩下藍光和綠光。靠近一點、停在淺處，潛水後再修正色彩。"}]}
       ],
-      "cta": "用潛水殼拍的照片和影片還是會偏藍或偏綠。你可以從照片圖庫用 UnderBlue 開啟，或在「照片」App 中分享到 UnderBlue。"
+      "cta": "用潛水殼拍的照片和影片還是會偏藍或偏綠。你可以從照片圖庫用 UnderBlue 開啟，或在「照片」App 中分享到 UnderBlue。UnderBlue 需要 iOS 26 或以上版本。"
     },
     "action-camera-underwater": {
       "modified": "2026-12-22",
@@ -218,7 +218,7 @@
             "rows": [
               [
                 "裝置",
-                "iPhone；Mac（另有獨立 App）",
+                "iPhone（iOS 26 或以上版本）；Mac（另有獨立 App，macOS 26、Apple 晶片）",
                 "iPhone、iPad、Mac",
                 "iPhone、Mac（Apple 晶片）、Android",
                 "iPhone、iPad、Mac",
@@ -245,7 +245,7 @@
               ],
               [
                 "免費使用",
-                "iPhone：3 張照片，之後每 24 小時 1 張照片與 1 段 10 秒影片，含浮水印。Mac：1 張照片與 1 段 10 秒影片",
+                "iPhone 與 Mac 相同：3 張照片，之後每 24 小時 1 張照片與 1 段 10 秒影片，含浮水印",
                 "照片無限量，含浮水印",
                 "一鍵調色。據使用者回報，每天有上限，非 VIP 會有浮水印",
                 "匯出內容含浮水印",
@@ -404,10 +404,10 @@
         ]}
       ],
       "cta": "用你自己的潛水照片試試 UnderBlue。",
-      "modified": "2026-12-22"
+      "modified": "2027-01-02"
     },
     "lightroom-vs-underwater-color-correction-apps": {
-      "modified": "2026-12-26",
+      "modified": "2027-01-02",
       "published": "2026-12-23",
       "title": "Lightroom 還是水下調色 App？怎麼選 | UnderBlue",
       "description": "潛水照片發藍，用 Lightroom 修還是用水下調色 App？依 Adobe 官方頁面和 App Store 資訊，比較價格、步驟、影片和限制。",
@@ -651,7 +651,7 @@
       "cta": "藍色的照片不代表沒救。用你自己的潛水照片試試 UnderBlue。"
     },
     "batch-underwater-photos-mac": {
-      "modified": "2026-12-22",
+      "modified": "2027-01-02",
       "published": "2026-11-18",
       "app": "mac",
       "title": "在 Mac 上批次修正整趟潛水的色彩 | UnderBlue",
@@ -699,7 +699,7 @@
         {
           "h": "免費版與 Pro",
           "p": [
-            "你可以免費試用匯出 1 張照片和 1 段 10 秒的影片。UnderBlue Pro 在美國 Mac App Store 為一次性購買 $19.99。它可解鎖批次處理、無限量照片、完整影片，以及支援的 4K 與 HDR 匯出。"
+            "免費試用範圍與 iPhone 版相同：先可匯出 3 張照片，之後每 24 小時 1 張；影片每 24 小時 1 支，僅前 10 秒，都帶浮水印。免費時一次只能處理剩餘的次數，所以整趟潛水的批次校正需要 Pro。UnderBlue Pro 在美國 Mac App Store 為一次性購買 $19.99。它可解鎖批次處理、無限量照片、完整影片，以及支援的 4K 與 HDR 匯出。"
           ]
         },
         {
@@ -1026,7 +1026,7 @@
       "cta": "UnderBlue 在 iPhone 上修正水中影片，並讓整段影片的色彩保持穩定。UnderBlue Pro 支援 4K 和 HDR 影片。"
     },
     "gopro-underwater-video-color-correction": {
-      "modified": "2026-12-27",
+      "modified": "2027-01-02",
       "published": "2026-12-27",
       "title": "如何在 iPhone 上幫 GoPro 水中影片調色 | UnderBlue",
       "description": "GoPro 潛水影片偏藍或偏綠？用 Quik 或讀卡機拷到 iPhone，修色後匯出。這裡整理了步驟、技巧和免費範圍。",
@@ -1080,7 +1080,7 @@
         {
           "h": "免費能做什麼",
           "p": [
-            "免費試用每 24 小時可匯出 1 支影片：前 10 秒，最高 1080p SDR，帶一個小浮水印。UnderBlue Pro 可匯出完整長度，最高到原始解析度（含 4K），支援時還能匯出 HDR。"
+            "免費試用每 24 小時可匯出 1 支影片：前 10 秒，最高 1080p SDR，帶一個小浮水印。UnderBlue Pro 可匯出完整長度，最高到原始解析度（含 4K），支援時還能匯出 HDR。UnderBlue 需要 iOS 26 或以上版本。"
           ]
         },
         {

@@ -104,7 +104,7 @@
       "cta": "UnderBlue corrige el color de todo el clip y lo mantiene estable de un fotograma a otro. Conserva la frecuencia de fotogramas, la sincronización y el audio originales. También puede exportar vídeo HDR si el vídeo original y tu iPhone lo admiten."
     },
     "smartphone-underwater-housing": {
-      "modified": "2026-12-27",
+      "modified": "2027-01-02",
       "title": "Cómo usar una carcasa submarina para móvil | UnderBlue",
       "description": "Cómo usar una carcasa submarina para móvil en snorkel y buceo. Por qué no basta con un móvil resistente al agua, cómo comprobar que no hay fugas y cómo conseguir mejores fotos y vídeos.",
       "h1": "Cómo usar una carcasa submarina para móvil",
@@ -114,7 +114,7 @@
       ],
       "sections": [
         {"h": "Un móvil resistente al agua no es una cámara de buceo", "p": [
-          "Los modelos iPhone 15, iPhone 16 y iPhone 17 tienen clasificación IP68: hasta 6 metros durante un máximo de 30 minutos. Pero Apple desaconseja nadar con un iPhone o sumergirlo a propósito.",
+          "Los modelos desde el iPhone 12 hasta el iPhone 18 Pro y el iPhone Duo tienen clasificación IP68: hasta 6 metros durante un máximo de 30 minutos. Pero Apple desaconseja nadar con un iPhone o sumergirlo a propósito.",
           "Además, la resistencia al agua puede disminuir con el tiempo. La garantía no cubre los daños causados por líquidos. Usa una carcasa siempre que nades, hagas snorkel o bucees."],
           "src": {"label": "Sobre la resistencia del iPhone 7 o modelos posteriores al polvo, el agua y las salpicaduras (Soporte técnico de Apple)", "href": "https://support.apple.com/es-es/108039"}},
         {"h": "Elige la carcasa adecuada", "ul": [
@@ -148,7 +148,7 @@
           "Aclara la carcasa cerrada con agua dulce. Sécala antes de abrirla. Mantenla fuera del sol directo."]},
         {"h": "Preguntas frecuentes", "qa": [{"q": "¿Puedo meterme en el mar con el iPhone sin carcasa?", "a": "Mejor no. Apple desaconseja nadar con un iPhone o sumergirlo a propósito, y la garantía no cubre los daños causados por líquidos."}, {"q": "¿Por qué la pantalla táctil no funciona bien bajo el agua?", "a": "La pantalla detecta el dedo por contacto y el agua la confunde. Usa una carcasa con botones o con una cubierta pensada para tocar bajo el agua."}, {"q": "¿Por qué salen azules las fotos submarinas del iPhone?", "a": "El agua absorbe primero la luz roja, así que quedan el azul y el verde. Acércate, quédate a poca profundidad y corrige el color después de la inmersión."}]}
       ],
-      "cta": "Las fotos y los vídeos hechos con una carcasa siguen saliendo azules o verdes. Ábrelos en UnderBlue desde tu fototeca, o compártelos con UnderBlue desde la app Fotos."
+      "cta": "Las fotos y los vídeos hechos con una carcasa siguen saliendo azules o verdes. Ábrelos en UnderBlue desde tu fototeca, o compártelos con UnderBlue desde la app Fotos. UnderBlue necesita iOS 26 o posterior."
     },
     "action-camera-underwater": {
       "modified": "2026-12-22",
@@ -219,7 +219,7 @@
             "rows": [
               [
                 "Dispositivos",
-                "iPhone; Mac (app aparte)",
+                "iPhone (iOS 26 o posterior); Mac (app aparte, macOS 26 y chip de Apple)",
                 "iPhone, iPad, Mac",
                 "iPhone, Mac (Apple silicon), Android",
                 "iPhone, iPad, Mac",
@@ -246,7 +246,7 @@
               ],
               [
                 "Uso gratis",
-                "iPhone: 3 fotos; después, 1 foto y un clip de vídeo de 10 segundos cada 24 horas, con marca de agua. Mac: 1 foto y un vídeo de 10 segundos",
+                "iPhone y Mac: 3 fotos; después, 1 foto y un clip de vídeo de 10 segundos cada 24 horas, con marca de agua",
                 "Fotos ilimitadas con marca de agua",
                 "Corrección con un toque. Según usuarios, hay un límite diario y marca de agua sin VIP",
                 "Las exportaciones llevan marca de agua",
@@ -405,10 +405,10 @@
         ]}
       ],
       "cta": "Prueba UnderBlue con tus propias fotos de buceo.",
-      "modified": "2026-12-22"
+      "modified": "2027-01-02"
     },
     "lightroom-vs-underwater-color-correction-apps": {
-      "modified": "2026-12-26",
+      "modified": "2027-01-02",
       "published": "2026-12-23",
       "title": "Lightroom o app de color submarino: cuál usar | UnderBlue",
       "description": "¿Lightroom o una app de un toque para fotos de buceo azules? Precio, pasos, vídeo y límites comparados, con datos de Adobe y del App Store.",
@@ -445,7 +445,7 @@
               [
                 "Dispositivos",
                 "iPhone, iPad, Android, Mac, Windows, web",
-                "iPhone; Mac (app aparte)"
+                "iPhone (iOS 26 o posterior); Mac (app aparte, macOS 26 y chip de Apple)"
               ],
               [
                 "Precio (EE. UU.)",
@@ -652,7 +652,7 @@
       "cta": "Una foto azul no está perdida. Prueba UnderBlue con tus propias fotos de buceo."
     },
     "batch-underwater-photos-mac": {
-      "modified": "2026-12-22",
+      "modified": "2027-01-02",
       "published": "2026-11-18",
       "app": "mac",
       "title": "Corrige el color de toda una inmersión en Mac, por lotes | UnderBlue",
@@ -700,7 +700,7 @@
         {
           "h": "Gratis y Pro",
           "p": [
-            "Puedes probar gratis la exportación de una foto y un vídeo de 10 segundos. UnderBlue Pro es una compra única de 19,99 USD en el Mac App Store de EE. UU. Desbloquea el procesamiento por lotes, fotos ilimitadas, vídeos completos y la exportación en 4K y HDR compatibles."
+            "La prueba gratuita es igual que en el iPhone: 3 fotos y, después, 1 foto cada 24 horas, además de los primeros 10 segundos de 1 vídeo cada 24 horas, siempre con marca de agua. Cada tanda gratuita procesa solo las exportaciones que te quedan, así que para una inmersión entera necesitas Pro. UnderBlue Pro es una compra única de 19,99 USD en el Mac App Store de EE. UU. Desbloquea el procesamiento por lotes, fotos ilimitadas, vídeos completos y la exportación en 4K y HDR compatibles."
           ]
         },
         {
@@ -1027,7 +1027,7 @@
       "cta": "UnderBlue corrige vídeos submarinos en tu iPhone y mantiene el color estable en todo el clip. Con UnderBlue Pro admite vídeo 4K y HDR."
     },
     "gopro-underwater-video-color-correction": {
-      "modified": "2026-12-27",
+      "modified": "2027-01-02",
       "published": "2026-12-27",
       "title": "Corregir el color de vídeos GoPro submarinos en iPhone | UnderBlue",
       "description": "¿Tus vídeos de buceo con GoPro salen azules o verdes? Cópialos al iPhone con Quik o un lector de tarjetas, corrige el color y exporta. Pasos y límites gratis.",
@@ -1081,7 +1081,7 @@
         {
           "h": "Qué es gratis",
           "p": [
-            "La prueba gratuita exporta un vídeo cada 24 horas: los primeros 10 segundos, hasta 1080p SDR, con una pequeña marca de agua. UnderBlue Pro exporta la duración completa, hasta la resolución original, 4K incluido, y HDR cuando es compatible."
+            "La prueba gratuita exporta un vídeo cada 24 horas: los primeros 10 segundos, hasta 1080p SDR, con una pequeña marca de agua. UnderBlue Pro exporta la duración completa, hasta la resolución original, 4K incluido, y HDR cuando es compatible. UnderBlue necesita iOS 26 o posterior."
           ]
         },
         {
