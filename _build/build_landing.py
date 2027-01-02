@@ -25,8 +25,10 @@ from pathlib import Path
 SITE = os.environ.get("UNDERBLUE_SITE", "https://underblue.enheart.me").rstrip("/")
 NAVER_SITE_VERIFICATION = "43d8ad26a6beb90956e334e1559de20fb61f7ee1"
 APP_STORE = "https://apps.apple.com/app/id6815881625"
-# A sister app by the same seller (Enheart), linked from every landing page (Jake, 5 Nov 2026).
+# Sister apps by the same seller (Enheart), linked from every landing and guide page.
 SISTER_APP = "https://apps.apple.com/app/id6813368660"
+DIVE_PHONE_APP = "https://apps.apple.com/app/id6853574512"
+DIVE_PHONE_SITE = "https://divephone.enheart.me"
 # The Mac app is a separate App Store record. Set its link when it is live;
 # the Mac section then shows a Mac App Store badge instead of "coming soon".
 MAC_APP_STORE = "https://apps.apple.com/app/id6824797138"
@@ -100,6 +102,7 @@ UI = {
         "support": "Support", "privacy": "Privacy Policy", "lang": "Language",
         "shots": "Screenshots",
         "sister_h": "Also by Enheart", "sister_p": "a dive logbook for scuba divers and freedivers.",
+        "divephone_p": "an iPhone underwater camera app for dive housings.",
     },
     "ko": {
         "badge_note": "무료 체험 · 계정 불필요 · 기기 안에서 처리",
@@ -112,6 +115,7 @@ UI = {
         "support": "지원", "privacy": "개인정보 처리방침", "lang": "언어",
         "shots": "스크린샷",
         "sister_h": "Enheart의 다른 앱", "sister_p": "스쿠버 다이버와 프리다이버를 위한 다이브 로그북입니다.",
+        "divephone_p": "다이빙 하우징에 넣은 iPhone을 위한 수중 카메라 앱입니다.",
     },
     "ja": {
         "badge_note": "無料でお試し · アカウント不要 · 端末内で処理",
@@ -124,6 +128,7 @@ UI = {
         "support": "サポート", "privacy": "プライバシーポリシー", "lang": "言語",
         "shots": "スクリーンショット",
         "sister_h": "Enheartのほかのアプリ", "sister_p": "スクーバダイバーとフリーダイバーのためのダイブログブックです。",
+        "divephone_p": "ダイビングハウジングに入れたiPhone向けの水中カメラアプリです。",
     },
     "zh-hans": {
         "badge_note": "免费试用 · 无需账号 · 在设备上处理",
@@ -136,6 +141,7 @@ UI = {
         "support": "支持", "privacy": "隐私政策", "lang": "语言",
         "shots": "截图",
         "sister_h": "Enheart 的其他应用", "sister_p": "为水肺潜水员和自由潜水员打造的潜水日志。",
+        "divephone_p": "为装在潜水防水壳中的 iPhone 打造的水下相机 App。",
     },
     "zh-hant": {
         "badge_note": "免費試用 · 不需帳號 · 在裝置上處理",
@@ -148,6 +154,7 @@ UI = {
         "support": "支援", "privacy": "隱私權政策", "lang": "語言",
         "shots": "螢幕截圖",
         "sister_h": "Enheart 的其他 App", "sister_p": "為水肺潛水員與自由潛水員打造的潛水日誌。",
+        "divephone_p": "為裝在潛水防水殼中的 iPhone 打造的水下相機 App。",
     },
     "es": {
         "badge_note": "Prueba gratis · Sin cuenta · Procesado en tu dispositivo",
@@ -160,6 +167,7 @@ UI = {
         "support": "Soporte", "privacy": "Política de privacidad", "lang": "Idioma",
         "shots": "Capturas de pantalla",
         "sister_h": "Más apps de Enheart", "sister_p": "un diario de inmersiones para buceadores y apneístas.",
+        "divephone_p": "una app de cámara submarina para el iPhone dentro de una carcasa de buceo.",
     },
 }
 
@@ -493,6 +501,7 @@ def page(loc, md, captions, guides):
 
   <section class="card sister">
     <h2>{e(ui["sister_h"])}</h2>
+    <p><a href="{store_link(DIVE_PHONE_APP, f'divephone-{key}-home')}">Dive Phone</a> — {e(ui["divephone_p"])}</p>
     <p><a href="{store_link(SISTER_APP, 'underblue-site')}">Bubbly Dive Logbook</a> — {e(ui["sister_p"])}</p>
   </section>
   </main>
@@ -644,6 +653,7 @@ def guide_page(loc, slug, guides):
 
   <section class="card sister">
     <h2>{e(UI[key]["sister_h"])}</h2>
+    <p><a href="{store_link(DIVE_PHONE_APP, f"divephone-{key}-{slug}")}">Dive Phone</a> — {e(UI[key]["divephone_p"])}</p>
     <p><a href="{store_link(SISTER_APP, f"bubbly-{key}-{slug}")}">Bubbly Dive Logbook</a> — {e(UI[key]["sister_p"])}</p>
   </section>
   </article>
